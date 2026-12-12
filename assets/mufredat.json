@@ -1,0 +1,4075 @@
+[
+  {
+    "sinavlar": [
+      "KPSS Lisans",
+      "KPSS Önlisans",
+      "KPSS Ortaöğretim"
+    ],
+    "dersler": [
+      {
+        "ders": "Türkçe",
+        "konular": [
+          "Sözcükte Anlam",
+          "Cümlede Anlam",
+          "Paragraf",
+          "Ses Bilgisi",
+          "Yazım Kuralları",
+          "Noktalama İşaretleri",
+          "Sözcükte Yapı",
+          "Sözcük Türleri (Ad, Sıfat, Zamir, Zarf, Edat-Bağlaç-Ünlem)",
+          "Fiiller (Çekim, Ek Fiil, Fiilimsiler, Çatı)",
+          "Cümle Türleri",
+          "Cümlenin Ögeleri",
+          "Anlatım Bozuklukları",
+          "Sözel Mantık"
+        ]
+      },
+      {
+        "ders": "Matematik",
+        "konular": [
+          "Temel Kavramlar",
+          {
+            "ad": "Sayı Basamakları",
+            "eski": [
+              "Sayılar"
+            ]
+          },
+          "Bölme ve Bölünebilme",
+          "EBOB - EKOK",
+          "Rasyonel Sayılar",
+          "Ondalık Sayılar",
+          {
+            "ad": "Üslü Sayılar",
+            "eski": [
+              "Üslü ve Köklü Sayılar"
+            ]
+          },
+          "Köklü Sayılar",
+          "Mutlak Değer",
+          "Çarpanlara Ayırma",
+          {
+            "ad": "Birinci Dereceden Denklemler",
+            "eski": [
+              "Denklemler ve Eşitsizlikler"
+            ]
+          },
+          "Eşitsizlikler",
+          "İkinci Dereceden Denklemler",
+          "Oran - Orantı",
+          "Yüzde Problemleri",
+          "Kâr - Zarar ve Faiz Problemleri",
+          "Karışım Problemleri",
+          {
+            "ad": "Sayı ve Kesir Problemleri",
+            "eski": [
+              "Problemler"
+            ]
+          },
+          "Yaş Problemleri",
+          "İşçi - Havuz Problemleri",
+          "Hareket (Hız) Problemleri",
+          "Kümeler",
+          "Fonksiyonlar ve İşlem",
+          "Modüler Aritmetik",
+          {
+            "ad": "Permütasyon ve Kombinasyon",
+            "eski": [
+              "Permütasyon - Kombinasyon - Olasılık"
+            ]
+          },
+          "Olasılık",
+          "Sayısal Mantık",
+          "Tablo ve Grafikler",
+          {
+            "ad": "Açılar ve Üçgenler",
+            "eski": [
+              "Geometri"
+            ]
+          },
+          "Çokgenler ve Dörtgenler",
+          "Çember ve Daire",
+          "Katı Cisimler",
+          "Analitik Geometri"
+        ]
+      },
+      {
+        "ders": "Tarih",
+        "konular": [
+          "İslamiyet Öncesi Türk Tarihi",
+          "İlk Türk-İslam Devletleri",
+          "Türkiye Selçuklu Devleti ve Anadolu Beylikleri",
+          "Osmanlı Kuruluş ve Yükselme",
+          "Osmanlı Duraklama ve Gerileme",
+          "Osmanlı Dağılma Dönemi",
+          "Osmanlı Kültür ve Medeniyeti",
+          "Birinci Dünya Savaşı ve Mondros",
+          "Millî Mücadele Hazırlık Dönemi",
+          "Kurtuluş Savaşı",
+          "Lozan ve Cumhuriyetin İlanı",
+          "Atatürk İlke ve İnkılapları",
+          "Atatürk Dönemi İç ve Dış Politika",
+          "Çağdaş Türk ve Dünya Tarihi"
+        ]
+      },
+      {
+        "ders": "Coğrafya",
+        "konular": [
+          "Türkiye'nin Coğrafi Konumu",
+          {
+            "ad": "Türkiye'nin Yerşekilleri",
+            "eski": [
+              "Türkiye'nin Fiziki Özellikleri"
+            ]
+          },
+          "Türkiye'nin İklimi",
+          "Türkiye'de Bitki Örtüsü ve Toprak",
+          "Türkiye'de Akarsular, Göller ve Denizler",
+          "Nüfus ve Yerleşme",
+          {
+            "ad": "Tarım ve Hayvancılık",
+            "eski": [
+              "Ekonomik Coğrafya"
+            ]
+          },
+          "Madenler ve Enerji",
+          "Sanayi",
+          "Ulaşım, Ticaret ve Turizm",
+          "Türkiye'nin Coğrafi Bölgeleri"
+        ]
+      },
+      {
+        "ders": "Vatandaşlık",
+        "konular": [
+          "Hukukun Temel Kavramları",
+          "Hukuk Kaynakları ve Hukuk Dalları",
+          "Devlet Biçimleri ve Demokrasi",
+          "Anayasa Hukuku",
+          "1982 Anayasası'nın Temel İlkeleri",
+          {
+            "ad": "Yasama",
+            "eski": [
+              "Yasama, Yürütme, Yargı"
+            ]
+          },
+          "Yürütme",
+          "Yargı",
+          "1982 Anayasası Temel Hak ve Ödevler",
+          "İnsan Hakları Hukuku",
+          "İdare Hukuku",
+          "Yerel Yönetimler",
+          "İdari Yargı ve İdarenin Denetimi"
+        ]
+      },
+      {
+        "ders": "Güncel Bilgiler",
+        "konular": [
+          "Türkiye'de Güncel Gelişmeler",
+          "Dünyada Güncel Gelişmeler",
+          "Uluslararası Kuruluşlar",
+          "Bilim, Kültür ve Spor",
+          "Türkiye'nin Sosyoekonomik Yapısı",
+          "Türk Kültür ve Sanatı"
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "AGS"
+    ],
+    "dersler": [
+      {
+        "ders": "Sözel Yetenek",
+        "konular": [
+          "Sözcükte Anlam",
+          "Cümlede Anlam",
+          "Anlatımın Oluşması",
+          "Paragrafta Anlam",
+          "Sözel Mantık"
+        ]
+      },
+      {
+        "ders": "Sayısal Yetenek",
+        "konular": [
+          {
+            "ad": "Temel Kavramlar",
+            "eski": [
+              "Temel Matematik"
+            ]
+          },
+          {
+            "ad": "Sayı Basamakları",
+            "eski": [
+              "Sayılar"
+            ]
+          },
+          "Bölme ve Bölünebilme",
+          "EBOB - EKOK",
+          "Rasyonel Sayılar",
+          "Ondalık Sayılar",
+          {
+            "ad": "Üslü Sayılar",
+            "eski": [
+              "Üslü ve Köklü Sayılar"
+            ]
+          },
+          "Köklü Sayılar",
+          "Mutlak Değer",
+          "Çarpanlara Ayırma",
+          {
+            "ad": "Birinci Dereceden Denklemler",
+            "eski": [
+              "Denklemler ve Eşitsizlikler"
+            ]
+          },
+          "Eşitsizlikler",
+          "İkinci Dereceden Denklemler",
+          "Oran - Orantı",
+          "Yüzde Problemleri",
+          "Kâr - Zarar ve Faiz Problemleri",
+          "Karışım Problemleri",
+          {
+            "ad": "Sayı ve Kesir Problemleri",
+            "eski": [
+              "Problemler"
+            ]
+          },
+          "Yaş Problemleri",
+          "İşçi - Havuz Problemleri",
+          "Hareket (Hız) Problemleri",
+          "Kümeler",
+          "Fonksiyonlar ve İşlem",
+          "Modüler Aritmetik",
+          {
+            "ad": "Permütasyon ve Kombinasyon",
+            "eski": [
+              "Permütasyon - Kombinasyon - Olasılık"
+            ]
+          },
+          "Olasılık",
+          {
+            "ad": "Açılar ve Üçgenler",
+            "eski": [
+              "Geometri"
+            ]
+          },
+          "Çokgenler ve Dörtgenler",
+          "Çember ve Daire",
+          {
+            "ad": "Grafik ve Tablo Yorumlama",
+            "eski": [
+              "Tablo ve Grafikler"
+            ]
+          },
+          {
+            "ad": "Mantıksal Muhakeme Problemleri",
+            "eski": [
+              "Sayısal Mantık"
+            ]
+          }
+        ]
+      },
+      {
+        "ders": "Tarih",
+        "konular": [
+          {
+            "ad": "İslamiyet Öncesi Türk Tarihi",
+            "eski": [
+              "Osmanlı Öncesi Türk Devletleri Tarihi"
+            ]
+          },
+          "İlk Türk-İslam Devletleri",
+          "Türkiye Selçuklu Devleti ve Anadolu Beylikleri",
+          {
+            "ad": "Osmanlı Kuruluş ve Yükselme",
+            "eski": [
+              "Osmanlı Tarihi"
+            ]
+          },
+          "Osmanlı Duraklama ve Gerileme",
+          "Osmanlı Dağılma Dönemi",
+          "Osmanlı Kültür ve Medeniyeti",
+          "Birinci Dünya Savaşı ve Mondros",
+          "Millî Mücadele Hazırlık Dönemi",
+          "Kurtuluş Savaşı",
+          "Lozan ve Cumhuriyetin İlanı",
+          {
+            "ad": "Atatürk İlke ve İnkılapları",
+            "eski": [
+              "Atatürk İlkeleri ve İnkılap Tarihi"
+            ]
+          },
+          "Atatürk Dönemi İç ve Dış Politika",
+          "Çağdaş Türk ve Dünya Tarihi"
+        ]
+      },
+      {
+        "ders": "Türkiye Coğrafyası",
+        "konular": [
+          "Türkiye'nin Coğrafi Konumu",
+          {
+            "ad": "Türkiye'nin Yerşekilleri",
+            "eski": [
+              "Türkiye Fiziki Coğrafyası"
+            ]
+          },
+          "Türkiye'nin İklimi",
+          "Türkiye'de Bitki Örtüsü ve Toprak",
+          "Türkiye'de Akarsular, Göller ve Denizler",
+          {
+            "ad": "Nüfus ve Yerleşme",
+            "eski": [
+              "Türkiye Beşerî ve Ekonomik Coğrafyası"
+            ]
+          },
+          "Tarım ve Hayvancılık",
+          "Madenler ve Enerji",
+          "Sanayi",
+          "Ulaşım, Ticaret ve Turizm",
+          "Türkiye'nin Coğrafi Bölgeleri"
+        ]
+      },
+      {
+        "ders": "Eğitim Bilimleri ve Türk Millî Eğitim Sistemi",
+        "konular": [
+          "Eğitim Tarihi, Felsefi, Toplumsal, Ekonomik ve Politik Temelleri",
+          "Öğretim Yöntem ve Teknikleri",
+          "Sınıf Yönetimi",
+          "Program Okuryazarlığı",
+          "Eğitimde Ölçme ve Değerlendirme",
+          "Öğrenme Psikolojisi",
+          "Gelişim Psikolojisi",
+          "Rehberlik",
+          "Eğitim ve Öğretim Teknolojileri",
+          "Türk Millî Eğitim Sisteminin Genel Yapısı",
+          "Türkiye Yüzyılı Maarif Modeli"
+        ]
+      },
+      {
+        "ders": "Mevzuat",
+        "konular": [
+          "Türkiye Cumhuriyeti Anayasası ve İnsan Hakları Hukuku",
+          "1739 sayılı Millî Eğitim Temel Kanunu",
+          "222 sayılı İlköğretim ve Eğitim Kanunu",
+          "7528 sayılı Öğretmenlik Mesleği Kanunu"
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "ALES"
+    ],
+    "dersler": [
+      {
+        "ders": "ALES Sayısal",
+        "konular": [
+          "Temel Kavramlar",
+          {
+            "ad": "Sayı Basamakları",
+            "eski": [
+              "Sayılar"
+            ]
+          },
+          "Bölme ve Bölünebilme",
+          "EBOB - EKOK",
+          "Rasyonel Sayılar",
+          "Ondalık Sayılar",
+          {
+            "ad": "Üslü Sayılar",
+            "eski": [
+              "Üslü ve Köklü Sayılar"
+            ]
+          },
+          "Köklü Sayılar",
+          "Mutlak Değer",
+          "Çarpanlara Ayırma",
+          {
+            "ad": "Birinci Dereceden Denklemler",
+            "eski": [
+              "Denklemler ve Eşitsizlikler"
+            ]
+          },
+          "Eşitsizlikler",
+          "İkinci Dereceden Denklemler",
+          "Oran - Orantı",
+          "Yüzde Problemleri",
+          "Kâr - Zarar ve Faiz Problemleri",
+          "Karışım Problemleri",
+          {
+            "ad": "Sayı ve Kesir Problemleri",
+            "eski": [
+              "Problemler"
+            ]
+          },
+          "Yaş Problemleri",
+          "İşçi - Havuz Problemleri",
+          "Hareket (Hız) Problemleri",
+          "Kümeler",
+          "Fonksiyonlar ve İşlem",
+          "Modüler Aritmetik",
+          {
+            "ad": "Permütasyon ve Kombinasyon",
+            "eski": [
+              "Permütasyon - Kombinasyon - Olasılık"
+            ]
+          },
+          "Olasılık",
+          "Sayısal Mantık",
+          "Tablo ve Grafikler",
+          {
+            "ad": "Açılar ve Üçgenler",
+            "eski": [
+              "Geometri"
+            ]
+          },
+          "Çokgenler ve Dörtgenler",
+          "Çember ve Daire",
+          "Katı Cisimler"
+        ]
+      },
+      {
+        "ders": "ALES Sözel",
+        "konular": [
+          "Sözcükte Anlam",
+          "Cümlede Anlam",
+          "Paragraf",
+          "Ses Bilgisi",
+          "Yazım Kuralları",
+          "Noktalama İşaretleri",
+          "Sözcükte Yapı",
+          "Sözcük Türleri (Ad, Sıfat, Zamir, Zarf, Edat-Bağlaç-Ünlem)",
+          "Fiiller (Çekim, Ek Fiil, Fiilimsiler, Çatı)",
+          "Cümle Türleri",
+          "Cümlenin Ögeleri",
+          "Anlatım Bozuklukları",
+          "Sözel Mantık"
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "ÖABT Sınıf Öğretmenliği"
+    ],
+    "dersler": [
+      {
+        "ders": "ÖABT: İlkokulda Temel Matematik",
+        "konular": [
+          {
+            "ad": "Doğal Sayılar ve Basamak Değeri",
+            "grup": "Sayılar ve İşlemler"
+          },
+          {
+            "ad": "Sayıları Okuma, Karşılaştırma ve Sıralama",
+            "grup": "Sayılar ve İşlemler"
+          },
+          {
+            "ad": "Toplama İşlemi",
+            "grup": "Sayılar ve İşlemler"
+          },
+          {
+            "ad": "Çıkarma İşlemi",
+            "grup": "Sayılar ve İşlemler"
+          },
+          {
+            "ad": "Çarpma İşlemi",
+            "grup": "Sayılar ve İşlemler"
+          },
+          {
+            "ad": "Bölme İşlemi",
+            "grup": "Sayılar ve İşlemler"
+          },
+          {
+            "ad": "Dört İşlem Problemleri",
+            "grup": "Sayılar ve İşlemler"
+          },
+          {
+            "ad": "Zihinden İşlemler ve Tahmin",
+            "grup": "Sayılar ve İşlemler"
+          },
+          {
+            "ad": "Bölünebilme Kuralları",
+            "grup": "Sayılar ve İşlemler"
+          },
+          {
+            "ad": "Asal Sayılar, EBOB - EKOK",
+            "grup": "Sayılar ve İşlemler"
+          },
+          {
+            "ad": "Kesirler (Kavram ve Gösterim)",
+            "grup": "Kesirler, Ondalık Sayılar ve Oran"
+          },
+          {
+            "ad": "Kesirlerle İşlemler",
+            "grup": "Kesirler, Ondalık Sayılar ve Oran"
+          },
+          {
+            "ad": "Ondalık Gösterim ve İşlemler",
+            "grup": "Kesirler, Ondalık Sayılar ve Oran"
+          },
+          {
+            "ad": "Yüzdeler",
+            "grup": "Kesirler, Ondalık Sayılar ve Oran"
+          },
+          {
+            "ad": "Oran - Orantı",
+            "grup": "Kesirler, Ondalık Sayılar ve Oran"
+          },
+          {
+            "ad": "Tam Sayılar",
+            "grup": "Kesirler, Ondalık Sayılar ve Oran"
+          },
+          {
+            "ad": "Uzunluk Ölçme",
+            "grup": "Ölçme"
+          },
+          {
+            "ad": "Zaman Ölçme",
+            "grup": "Ölçme"
+          },
+          {
+            "ad": "Sıvı ve Kütle Ölçme",
+            "grup": "Ölçme"
+          },
+          {
+            "ad": "Çevre ve Alan",
+            "grup": "Ölçme"
+          },
+          {
+            "ad": "Hacim",
+            "grup": "Ölçme"
+          },
+          {
+            "ad": "Açılar",
+            "grup": "Geometri"
+          },
+          {
+            "ad": "Üçgenler ve Dörtgenler",
+            "grup": "Geometri"
+          },
+          {
+            "ad": "Simetri ve Dönüşümler",
+            "grup": "Geometri"
+          },
+          {
+            "ad": "Geometrik Cisimler",
+            "grup": "Geometri"
+          },
+          {
+            "ad": "Veri Toplama ve Grafikler (Tablo, Sütun, Çizgi, Daire)",
+            "grup": "Veri ve Olasılık"
+          },
+          {
+            "ad": "Olasılık Kavramı",
+            "grup": "Veri ve Olasılık"
+          },
+          {
+            "ad": "Örüntüler",
+            "grup": "Cebirsel Düşünme ve Problem Çözme"
+          },
+          {
+            "ad": "Eşitlik ve Denklem",
+            "grup": "Cebirsel Düşünme ve Problem Çözme"
+          },
+          {
+            "ad": "Kümeler ve Mantık",
+            "grup": "Cebirsel Düşünme ve Problem Çözme"
+          },
+          {
+            "ad": "Matematiksel Akıl Yürütme ve Problem Çözme",
+            "grup": "Cebirsel Düşünme ve Problem Çözme"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: İlkokulda Temel Fen Bilimleri",
+        "konular": [
+          {
+            "ad": "Canlıların Sınıflandırılması",
+            "grup": "Canlılar ve Yaşam"
+          },
+          {
+            "ad": "Hayvanlar ve Bitkiler",
+            "grup": "Canlılar ve Yaşam"
+          },
+          {
+            "ad": "Hücre ve Organeller",
+            "grup": "Canlılar ve Yaşam"
+          },
+          {
+            "ad": "Besin Zinciri ve Ekosistem",
+            "grup": "Canlılar ve Yaşam"
+          },
+          {
+            "ad": "İnsan Vücudu: Sindirim, Dolaşım, Solunum",
+            "grup": "Canlılar ve Yaşam"
+          },
+          {
+            "ad": "İnsan Vücudu: Boşaltım, Sinir, Duyu Organları",
+            "grup": "Canlılar ve Yaşam"
+          },
+          {
+            "ad": "Üreme, Büyüme ve Gelişme",
+            "grup": "Canlılar ve Yaşam"
+          },
+          {
+            "ad": "Madde ve Özellikleri",
+            "grup": "Madde ve Değişim"
+          },
+          {
+            "ad": "Maddenin Halleri ve Isının Etkisi",
+            "grup": "Madde ve Değişim"
+          },
+          {
+            "ad": "Karışımlar ve Ayrıştırma Yöntemleri",
+            "grup": "Madde ve Değişim"
+          },
+          {
+            "ad": "Atom ve Kimyasal Değişimler",
+            "grup": "Madde ve Değişim"
+          },
+          {
+            "ad": "Asitler ve Bazlar",
+            "grup": "Madde ve Değişim"
+          },
+          {
+            "ad": "Hareket ve Kuvvet",
+            "grup": "Fiziksel Olaylar"
+          },
+          {
+            "ad": "Sürtünme Kuvveti",
+            "grup": "Fiziksel Olaylar"
+          },
+          {
+            "ad": "Basit Makineler",
+            "grup": "Fiziksel Olaylar"
+          },
+          {
+            "ad": "İş, Güç ve Enerji",
+            "grup": "Fiziksel Olaylar"
+          },
+          {
+            "ad": "Enerji Dönüşümleri",
+            "grup": "Fiziksel Olaylar"
+          },
+          {
+            "ad": "Isı ve Sıcaklık",
+            "grup": "Fiziksel Olaylar"
+          },
+          {
+            "ad": "Işık, Yansıma ve Kırılma",
+            "grup": "Fiziksel Olaylar"
+          },
+          {
+            "ad": "Ses ve Özellikleri",
+            "grup": "Fiziksel Olaylar"
+          },
+          {
+            "ad": "Elektrik ve Devreler",
+            "grup": "Fiziksel Olaylar"
+          },
+          {
+            "ad": "Mıknatıs ve Manyetizma",
+            "grup": "Fiziksel Olaylar"
+          },
+          {
+            "ad": "Dünya'nın Yapısı ve Hareketleri",
+            "grup": "Dünya ve Uzay"
+          },
+          {
+            "ad": "Ay ve Güneş (Evreler, Tutulmalar)",
+            "grup": "Dünya ve Uzay"
+          },
+          {
+            "ad": "Gök Cisimleri ve Uzay",
+            "grup": "Dünya ve Uzay"
+          },
+          {
+            "ad": "Hava Olayları ve İklim",
+            "grup": "Dünya ve Uzay"
+          },
+          {
+            "ad": "Çevre Sorunları ve Çözümleri",
+            "grup": "Çevre ve Enerji"
+          },
+          {
+            "ad": "Yenilenebilir Enerji Kaynakları",
+            "grup": "Çevre ve Enerji"
+          },
+          {
+            "ad": "Bilimsel Süreç Becerileri",
+            "grup": "Bilim ve Teknoloji"
+          },
+          {
+            "ad": "Bilim, Teknoloji ve Toplum",
+            "grup": "Bilim ve Teknoloji"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: Türk Dili",
+        "konular": [
+          {
+            "ad": "Dilin Tanımı ve Temel Kavramlar",
+            "grup": "Dil ve Türkçenin Tarihi"
+          },
+          {
+            "ad": "Türkçenin Tarihî Gelişimi",
+            "grup": "Dil ve Türkçenin Tarihi"
+          },
+          {
+            "ad": "Türk Lehçeleri ve Türk Dilinin Dünya Dillerindeki Yeri",
+            "grup": "Dil ve Türkçenin Tarihi"
+          },
+          {
+            "ad": "Ses Bilgisi ve Ses Olayları",
+            "grup": "Ses ve Yapı Bilgisi"
+          },
+          {
+            "ad": "Yazım Kuralları",
+            "grup": "Ses ve Yapı Bilgisi"
+          },
+          {
+            "ad": "Noktalama İşaretleri",
+            "grup": "Ses ve Yapı Bilgisi"
+          },
+          {
+            "ad": "Sözcükte Yapı (Kök, Gövde, Ek)",
+            "grup": "Ses ve Yapı Bilgisi"
+          },
+          {
+            "ad": "Adlar, Sıfatlar ve Zamirler",
+            "grup": "Sözcük Türleri ve Fiiller"
+          },
+          {
+            "ad": "Zarflar, Edat, Bağlaç ve Ünlem",
+            "grup": "Sözcük Türleri ve Fiiller"
+          },
+          {
+            "ad": "Fiiller ve Fiil Çekimi",
+            "grup": "Sözcük Türleri ve Fiiller"
+          },
+          {
+            "ad": "Fiilimsiler",
+            "grup": "Sözcük Türleri ve Fiiller"
+          },
+          {
+            "ad": "Cümlenin Ögeleri",
+            "grup": "Cümle Bilgisi"
+          },
+          {
+            "ad": "Cümle Türleri",
+            "grup": "Cümle Bilgisi"
+          },
+          {
+            "ad": "Anlatım Bozuklukları",
+            "grup": "Cümle Bilgisi"
+          },
+          {
+            "ad": "Sözcükte Anlam",
+            "grup": "Anlam ve Anlatım"
+          },
+          {
+            "ad": "Cümlede Anlam",
+            "grup": "Anlam ve Anlatım"
+          },
+          {
+            "ad": "Paragraf",
+            "grup": "Anlam ve Anlatım"
+          },
+          {
+            "ad": "Anlatım Biçimleri ve Metin Türleri",
+            "grup": "Anlam ve Anlatım"
+          },
+          {
+            "ad": "Söz Sanatları",
+            "grup": "Anlam ve Anlatım"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: Türk Tarihi ve Kültürü",
+        "konular": [
+          {
+            "ad": "Tarih Bilimi ve Kavramlar",
+            "grup": "İslamiyet Öncesi Türk Tarihi"
+          },
+          {
+            "ad": "İslamiyet Öncesi Türk Devletleri (Hunlar, Göktürkler, Uygurlar)",
+            "grup": "İslamiyet Öncesi Türk Tarihi"
+          },
+          {
+            "ad": "İslamiyet Öncesi Türk Kültür ve Medeniyeti",
+            "grup": "İslamiyet Öncesi Türk Tarihi"
+          },
+          {
+            "ad": "Türklerin İslamiyet'i Kabulü",
+            "grup": "İlk Türk-İslam Devletleri"
+          },
+          {
+            "ad": "Karahanlılar ve Gazneliler",
+            "grup": "İlk Türk-İslam Devletleri"
+          },
+          {
+            "ad": "Büyük Selçuklu Devleti",
+            "grup": "İlk Türk-İslam Devletleri"
+          },
+          {
+            "ad": "Anadolu Selçuklu Devleti ve Anadolu Beylikleri",
+            "grup": "İlk Türk-İslam Devletleri"
+          },
+          {
+            "ad": "Osmanlı Kuruluş Dönemi",
+            "grup": "Osmanlı Tarihi"
+          },
+          {
+            "ad": "Osmanlı Yükselme Dönemi",
+            "grup": "Osmanlı Tarihi"
+          },
+          {
+            "ad": "Osmanlı Duraklama ve Gerileme Dönemleri",
+            "grup": "Osmanlı Tarihi"
+          },
+          {
+            "ad": "Osmanlı Dağılma Dönemi ve Islahatlar",
+            "grup": "Osmanlı Tarihi"
+          },
+          {
+            "ad": "Osmanlı Kültür ve Medeniyeti",
+            "grup": "Osmanlı Tarihi"
+          },
+          {
+            "ad": "I. Dünya Savaşı",
+            "grup": "Millî Mücadele ve Cumhuriyet"
+          },
+          {
+            "ad": "Millî Mücadele Hazırlık Dönemi",
+            "grup": "Millî Mücadele ve Cumhuriyet"
+          },
+          {
+            "ad": "Kurtuluş Savaşı Cepheleri ve Lozan",
+            "grup": "Millî Mücadele ve Cumhuriyet"
+          },
+          {
+            "ad": "Atatürk İnkılapları",
+            "grup": "Millî Mücadele ve Cumhuriyet"
+          },
+          {
+            "ad": "Atatürk İlkeleri",
+            "grup": "Millî Mücadele ve Cumhuriyet"
+          },
+          {
+            "ad": "Atatürk Dönemi İç ve Dış Politika",
+            "grup": "Millî Mücadele ve Cumhuriyet"
+          },
+          {
+            "ad": "Çağdaş Türk ve Dünya Tarihi",
+            "grup": "Millî Mücadele ve Cumhuriyet"
+          },
+          {
+            "ad": "Türk Sanatı, Edebiyatı ve Kültür Mirası",
+            "grup": "Kültür ve Sanat"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: Türkiye Coğrafyası ve Jeopolitiği",
+        "konular": [
+          {
+            "ad": "Türkiye'nin Matematik ve Özel Konumu",
+            "grup": "Fiziki Coğrafya"
+          },
+          {
+            "ad": "Türkiye'nin Jeolojik Yapısı ve İç Kuvvetler",
+            "grup": "Fiziki Coğrafya"
+          },
+          {
+            "ad": "Dış Kuvvetler ve Aşınım Şekilleri",
+            "grup": "Fiziki Coğrafya"
+          },
+          {
+            "ad": "Dağlar, Ovalar ve Platolar",
+            "grup": "Fiziki Coğrafya"
+          },
+          {
+            "ad": "Akarsular",
+            "grup": "Fiziki Coğrafya"
+          },
+          {
+            "ad": "Göller ve Denizler",
+            "grup": "Fiziki Coğrafya"
+          },
+          {
+            "ad": "İklim Elemanları ve Türkiye İklimi",
+            "grup": "Fiziki Coğrafya"
+          },
+          {
+            "ad": "Bitki Örtüsü ve Toprak",
+            "grup": "Fiziki Coğrafya"
+          },
+          {
+            "ad": "Nüfus ve Göç",
+            "grup": "Beşerî ve Ekonomik Coğrafya"
+          },
+          {
+            "ad": "Yerleşme",
+            "grup": "Beşerî ve Ekonomik Coğrafya"
+          },
+          {
+            "ad": "Tarım ve Hayvancılık",
+            "grup": "Beşerî ve Ekonomik Coğrafya"
+          },
+          {
+            "ad": "Madenler ve Enerji Kaynakları",
+            "grup": "Beşerî ve Ekonomik Coğrafya"
+          },
+          {
+            "ad": "Sanayi",
+            "grup": "Beşerî ve Ekonomik Coğrafya"
+          },
+          {
+            "ad": "Ulaşım ve Ticaret",
+            "grup": "Beşerî ve Ekonomik Coğrafya"
+          },
+          {
+            "ad": "Turizm",
+            "grup": "Beşerî ve Ekonomik Coğrafya"
+          },
+          {
+            "ad": "Marmara ve Ege Bölgeleri",
+            "grup": "Coğrafi Bölgeler"
+          },
+          {
+            "ad": "Akdeniz ve İç Anadolu Bölgeleri",
+            "grup": "Coğrafi Bölgeler"
+          },
+          {
+            "ad": "Karadeniz, Doğu Anadolu ve Güneydoğu Anadolu Bölgeleri",
+            "grup": "Coğrafi Bölgeler"
+          },
+          {
+            "ad": "Doğal Afetler",
+            "grup": "Doğal Afetler ve Jeopolitik"
+          },
+          {
+            "ad": "Jeopolitik Kavramlar",
+            "grup": "Doğal Afetler ve Jeopolitik"
+          },
+          {
+            "ad": "Türkiye'nin Jeopolitik Konumu (Boğazlar, Enerji Koridorları)",
+            "grup": "Doğal Afetler ve Jeopolitik"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: Çocuk Edebiyatı",
+        "konular": [
+          {
+            "ad": "Çocuk Edebiyatının Tanımı ve Özellikleri",
+            "grup": "Temel Kavramlar ve Gelişim"
+          },
+          {
+            "ad": "Dünyada Çocuk Edebiyatının Gelişimi",
+            "grup": "Temel Kavramlar ve Gelişim"
+          },
+          {
+            "ad": "Türkiye'de Çocuk Edebiyatı",
+            "grup": "Temel Kavramlar ve Gelişim"
+          },
+          {
+            "ad": "Çocuk Gelişimi ve Okuma",
+            "grup": "Temel Kavramlar ve Gelişim"
+          },
+          {
+            "ad": "Masal",
+            "grup": "Edebî Türler"
+          },
+          {
+            "ad": "Fabl",
+            "grup": "Edebî Türler"
+          },
+          {
+            "ad": "Efsane ve Destan",
+            "grup": "Edebî Türler"
+          },
+          {
+            "ad": "Çocuk Hikâyesi",
+            "grup": "Edebî Türler"
+          },
+          {
+            "ad": "Çocuk Romanı",
+            "grup": "Edebî Türler"
+          },
+          {
+            "ad": "Çocuk Şiiri",
+            "grup": "Edebî Türler"
+          },
+          {
+            "ad": "Çocuk Tiyatrosu ve Drama",
+            "grup": "Edebî Türler"
+          },
+          {
+            "ad": "Bilgilendirici Çocuk Kitapları",
+            "grup": "Kitap Türleri ve Ortamlar"
+          },
+          {
+            "ad": "Resimli Çocuk Kitapları",
+            "grup": "Kitap Türleri ve Ortamlar"
+          },
+          {
+            "ad": "Çizgi Roman",
+            "grup": "Kitap Türleri ve Ortamlar"
+          },
+          {
+            "ad": "Çocuk Dergileri",
+            "grup": "Kitap Türleri ve Ortamlar"
+          },
+          {
+            "ad": "Çocuk Kitaplarını Değerlendirme Ölçütleri",
+            "grup": "Değerlendirme ve Yazarlar"
+          },
+          {
+            "ad": "Önemli Çocuk Edebiyatı Yazarları",
+            "grup": "Değerlendirme ve Yazarlar"
+          },
+          {
+            "ad": "Okuma Alışkanlığı ve Medya",
+            "grup": "Değerlendirme ve Yazarlar"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: Alan Eğitimi",
+        "konular": [
+          {
+            "ad": "Hayat Bilgisi Öğretimi",
+            "eski": [
+              "Hayat Bilgisi Öğretim Programı ve Yaklaşımları",
+              "Hayat Bilgisi Öğretiminde Yöntem ve Teknikler"
+            ]
+          },
+          {
+            "ad": "Sosyal Bilgiler Öğretimi",
+            "eski": [
+              "Sosyal Bilgiler Öğretim Programı ve Öğrenme Alanları",
+              "Sosyal Bilgiler Öğretiminde Yöntem ve Teknikler"
+            ]
+          },
+          {
+            "ad": "Din Kültürü ve Ahlak Bilgisi Öğretimi",
+            "eski": [
+              "Din Kültürü ve Ahlak Bilgisi Öğretim Programı",
+              "Din Kültürü ve Ahlak Bilgisi Öğretiminde Yöntemler"
+            ]
+          },
+          {
+            "ad": "Fen Bilgisi Öğretimi",
+            "eski": [
+              "Fen Bilgisi Öğretim Programı ve Yaklaşımları",
+              "Fen Öğretiminde Deney ve Gözlem"
+            ]
+          },
+          {
+            "ad": "Sanat, Müzik ve Drama Öğretimi",
+            "eski": [
+              "Drama",
+              "Görsel Sanatlar Öğretimi",
+              "Müzik Öğretimi"
+            ]
+          },
+          {
+            "ad": "Matematik Öğretimi",
+            "eski": [
+              "Matematik Öğretim Programı",
+              "Doğal Sayıların Öğretimi",
+              "Kesirlerin ve Ondalık Gösterimin Öğretimi",
+              "Geometri ve Ölçmenin Öğretimi",
+              "Problem Çözme Öğretimi"
+            ]
+          },
+          {
+            "ad": "Türkçe Öğretimi",
+            "eski": [
+              "İlk Okuma ve Yazma Öğretimi",
+              "Türkçe Öğretimi: Dinleme ve Konuşma",
+              "Türkçe Öğretimi: Okuma ve Yazma"
+            ]
+          },
+          {
+            "ad": "Oyun ve Beden Eğitimi Öğretimi",
+            "eski": [
+              "Oyun ve Fiziki Etkinliklerin Öğretimi"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "ÖABT Matematik"
+    ],
+    "dersler": [
+      {
+        "ders": "ÖABT: Analiz",
+        "konular": [
+          {
+            "ad": "Gerçel Sayılar ve Özellikleri",
+            "grup": "Gerçel Sayılar, Diziler ve Seriler"
+          },
+          {
+            "ad": "Fonksiyonlar",
+            "grup": "Gerçel Sayılar, Diziler ve Seriler"
+          },
+          {
+            "ad": "Diziler ve Yakınsaklık",
+            "grup": "Gerçel Sayılar, Diziler ve Seriler"
+          },
+          {
+            "ad": "Seriler ve Yakınsaklık Testleri",
+            "grup": "Gerçel Sayılar, Diziler ve Seriler"
+          },
+          {
+            "ad": "Limit",
+            "grup": "Limit, Süreklilik ve Türev"
+          },
+          {
+            "ad": "Süreklilik",
+            "grup": "Limit, Süreklilik ve Türev"
+          },
+          {
+            "ad": "Türev ve Kuralları",
+            "grup": "Limit, Süreklilik ve Türev"
+          },
+          {
+            "ad": "Türevin Uygulamaları",
+            "grup": "Limit, Süreklilik ve Türev"
+          },
+          {
+            "ad": "Belirsiz İntegral",
+            "grup": "İntegral"
+          },
+          {
+            "ad": "Belirli İntegral",
+            "grup": "İntegral"
+          },
+          {
+            "ad": "İntegral Uygulamaları (Alan, Hacim, Yay Uzunluğu)",
+            "grup": "İntegral"
+          },
+          {
+            "ad": "Genelleştirilmiş İntegraller",
+            "grup": "İntegral"
+          },
+          {
+            "ad": "Kuvvet Serileri ve Taylor Serisi",
+            "grup": "Gerçel Sayılar, Diziler ve Seriler"
+          },
+          {
+            "ad": "Çok Değişkenli Fonksiyonlar",
+            "grup": "Çok Değişkenli Analiz"
+          },
+          {
+            "ad": "Kısmi Türevler",
+            "grup": "Çok Değişkenli Analiz"
+          },
+          {
+            "ad": "Katlı İntegraller",
+            "grup": "Çok Değişkenli Analiz"
+          },
+          {
+            "ad": "Vektör Analizi",
+            "grup": "Çok Değişkenli Analiz"
+          },
+          {
+            "ad": "Birinci Mertebe Diferansiyel Denklemler",
+            "grup": "Diferansiyel Denklemler"
+          },
+          {
+            "ad": "Yüksek Mertebe Lineer Diferansiyel Denklemler",
+            "grup": "Diferansiyel Denklemler"
+          },
+          {
+            "ad": "Karmaşık Sayılar",
+            "grup": "Karmaşık Analiz ve Topoloji"
+          },
+          {
+            "ad": "Karmaşık Fonksiyonlar",
+            "grup": "Karmaşık Analiz ve Topoloji"
+          },
+          {
+            "ad": "Metrik Uzaylar ve Topoloji Temelleri",
+            "grup": "Karmaşık Analiz ve Topoloji"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: Cebir",
+        "konular": [
+          {
+            "ad": "Mantık ve Kümeler",
+            "grup": "Mantık, Kümeler ve Bağıntılar"
+          },
+          {
+            "ad": "Bağıntılar",
+            "grup": "Mantık, Kümeler ve Bağıntılar"
+          },
+          {
+            "ad": "Fonksiyonlar",
+            "grup": "Mantık, Kümeler ve Bağıntılar"
+          },
+          {
+            "ad": "Doğal Sayılar ve Tümevarım",
+            "grup": "Sayılar Teorisi ve Polinomlar"
+          },
+          {
+            "ad": "Tam Sayılar ve Bölünebilme",
+            "grup": "Sayılar Teorisi ve Polinomlar"
+          },
+          {
+            "ad": "EBOB - EKOK ve Asal Sayılar",
+            "grup": "Sayılar Teorisi ve Polinomlar"
+          },
+          {
+            "ad": "Kongrüanslar",
+            "grup": "Sayılar Teorisi ve Polinomlar"
+          },
+          {
+            "ad": "Diophant Denklemleri",
+            "grup": "Sayılar Teorisi ve Polinomlar"
+          },
+          {
+            "ad": "Polinomlar",
+            "grup": "Sayılar Teorisi ve Polinomlar"
+          },
+          {
+            "ad": "Gruplar",
+            "grup": "Grup, Halka ve Cisimler"
+          },
+          {
+            "ad": "Alt Gruplar ve Bölüm Grupları",
+            "grup": "Grup, Halka ve Cisimler"
+          },
+          {
+            "ad": "Permütasyon Grupları",
+            "grup": "Grup, Halka ve Cisimler"
+          },
+          {
+            "ad": "Halkalar",
+            "grup": "Grup, Halka ve Cisimler"
+          },
+          {
+            "ad": "İdealler",
+            "grup": "Grup, Halka ve Cisimler"
+          },
+          {
+            "ad": "Cisimler",
+            "grup": "Grup, Halka ve Cisimler"
+          },
+          {
+            "ad": "Matrisler",
+            "grup": "Lineer Cebir"
+          },
+          {
+            "ad": "Determinantlar",
+            "grup": "Lineer Cebir"
+          },
+          {
+            "ad": "Lineer Denklem Sistemleri",
+            "grup": "Lineer Cebir"
+          },
+          {
+            "ad": "Vektör Uzayları",
+            "grup": "Lineer Cebir"
+          },
+          {
+            "ad": "Lineer Dönüşümler",
+            "grup": "Lineer Cebir"
+          },
+          {
+            "ad": "Özdeğer ve Özvektörler",
+            "grup": "Lineer Cebir"
+          },
+          {
+            "ad": "İç Çarpım Uzayları",
+            "grup": "Lineer Cebir"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: Geometri",
+        "konular": [
+          {
+            "ad": "Öklid Geometrisi Temelleri",
+            "grup": "Öklid Geometrisi"
+          },
+          {
+            "ad": "Üçgenler",
+            "grup": "Öklid Geometrisi"
+          },
+          {
+            "ad": "Çokgenler",
+            "grup": "Öklid Geometrisi"
+          },
+          {
+            "ad": "Çember ve Daire",
+            "grup": "Öklid Geometrisi"
+          },
+          {
+            "ad": "Benzerlik ve Alan",
+            "grup": "Öklid Geometrisi"
+          },
+          {
+            "ad": "Trigonometri",
+            "grup": "Öklid Geometrisi"
+          },
+          {
+            "ad": "Analitik Geometri (Doğru)",
+            "grup": "Analitik Geometri"
+          },
+          {
+            "ad": "Konikler (Çember, Elips, Parabol, Hiperbol)",
+            "grup": "Analitik Geometri"
+          },
+          {
+            "ad": "Vektörler ve Skaler Çarpım",
+            "grup": "Analitik Geometri"
+          },
+          {
+            "ad": "Uzayda Doğru ve Düzlem",
+            "grup": "Analitik Geometri"
+          },
+          {
+            "ad": "Katı Cisimler",
+            "grup": "Uzay ve Dönüşüm Geometrisi"
+          },
+          {
+            "ad": "Dönüşüm Geometrisi (Öteleme, Yansıma, Dönme)",
+            "grup": "Uzay ve Dönüşüm Geometrisi"
+          },
+          {
+            "ad": "Öklid Dışı Geometriler",
+            "grup": "Modern Geometri"
+          },
+          {
+            "ad": "Diferansiyel Geometri Temelleri",
+            "grup": "Modern Geometri"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: Uygulamalı Matematik",
+        "konular": [
+          {
+            "ad": "Mantık ve Kanıt Yöntemleri",
+            "grup": "Mantık ve Sayma"
+          },
+          {
+            "ad": "Sayma Yöntemleri",
+            "grup": "Mantık ve Sayma"
+          },
+          {
+            "ad": "Permütasyon ve Kombinasyon",
+            "grup": "Mantık ve Sayma"
+          },
+          {
+            "ad": "Olasılık",
+            "grup": "Olasılık ve İstatistik"
+          },
+          {
+            "ad": "Rastgele Değişkenler ve Dağılımlar",
+            "grup": "Olasılık ve İstatistik"
+          },
+          {
+            "ad": "İstatistik (Merkezi Eğilim ve Yayılım)",
+            "grup": "Olasılık ve İstatistik"
+          },
+          {
+            "ad": "Regresyon ve Korelasyon",
+            "grup": "Olasılık ve İstatistik"
+          },
+          {
+            "ad": "Hipotez Testleri ve Güven Aralıkları",
+            "grup": "Olasılık ve İstatistik"
+          },
+          {
+            "ad": "Sayısal Analiz: Kök Bulma ve Enterpolasyon",
+            "grup": "Sayısal Analiz ve Optimizasyon"
+          },
+          {
+            "ad": "Sayısal Analiz: Sayısal Türev ve İntegral",
+            "grup": "Sayısal Analiz ve Optimizasyon"
+          },
+          {
+            "ad": "Lineer Programlama",
+            "grup": "Sayısal Analiz ve Optimizasyon"
+          },
+          {
+            "ad": "Graf Teorisi",
+            "grup": "Sayısal Analiz ve Optimizasyon"
+          },
+          {
+            "ad": "Matematik Tarihi",
+            "grup": "Matematik Tarihi"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "ÖABT Din Kültürü"
+    ],
+    "dersler": [
+      {
+        "ders": "ÖABT: Temel İslam Bilimleri",
+        "konular": [
+          {
+            "ad": "Kur'an'ın Vahyi, Tarihi ve Kur'an İlimleri",
+            "grup": "Kur'an İlimleri ve Tefsir"
+          },
+          {
+            "ad": "Tecvid",
+            "grup": "Kur'an İlimleri ve Tefsir"
+          },
+          {
+            "ad": "Tefsir Tarihi",
+            "grup": "Kur'an İlimleri ve Tefsir"
+          },
+          {
+            "ad": "Tefsir Usulü",
+            "grup": "Kur'an İlimleri ve Tefsir"
+          },
+          {
+            "ad": "Seçme Ayetlerin Tefsiri",
+            "grup": "Kur'an İlimleri ve Tefsir"
+          },
+          {
+            "ad": "Hadis Tarihi",
+            "grup": "Hadis"
+          },
+          {
+            "ad": "Hadis Usulü",
+            "grup": "Hadis"
+          },
+          {
+            "ad": "Hadis Rivayet İlimleri",
+            "grup": "Hadis"
+          },
+          {
+            "ad": "Hadis Metinleri ve Şerhleri",
+            "grup": "Hadis"
+          },
+          {
+            "ad": "Fıkıh Tarihi",
+            "grup": "Fıkıh"
+          },
+          {
+            "ad": "Fıkıh Usulü",
+            "grup": "Fıkıh"
+          },
+          {
+            "ad": "Fıkıh Mezhepleri ve Kaynakları",
+            "grup": "Fıkıh"
+          },
+          {
+            "ad": "İbadetler (Taharet, Namaz, Oruç, Zekât, Hac)",
+            "grup": "Fıkıh"
+          },
+          {
+            "ad": "Muamelat (Alım-Satım, Faiz)",
+            "grup": "Fıkıh"
+          },
+          {
+            "ad": "Aile Hukuku",
+            "grup": "Fıkıh"
+          },
+          {
+            "ad": "Ceza Hukuku",
+            "grup": "Fıkıh"
+          },
+          {
+            "ad": "Akaid (İman Esasları)",
+            "grup": "Akaid ve Kelam"
+          },
+          {
+            "ad": "Kelam Tarihi",
+            "grup": "Akaid ve Kelam"
+          },
+          {
+            "ad": "Kelam Problemleri",
+            "grup": "Akaid ve Kelam"
+          },
+          {
+            "ad": "Kelam Ekolleri (Mutezile, Eşariyye, Maturidiyye)",
+            "grup": "Akaid ve Kelam"
+          },
+          {
+            "ad": "İslam Mezhepleri Tarihi (Haricilik, Şia ve Diğerleri)",
+            "grup": "Mezhepler ve Tasavvuf"
+          },
+          {
+            "ad": "Çağdaş Dinî Akımlar",
+            "grup": "Mezhepler ve Tasavvuf"
+          },
+          {
+            "ad": "Tasavvuf Tarihi ve Temel Kavramlar",
+            "grup": "Mezhepler ve Tasavvuf"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: İslam Tarihi ve Siyer",
+        "konular": [
+          {
+            "ad": "Cahiliye Dönemi",
+            "grup": "Cahiliye ve Siyer"
+          },
+          {
+            "ad": "Siyer: Mekke Dönemi",
+            "grup": "Cahiliye ve Siyer"
+          },
+          {
+            "ad": "Siyer: Medine Dönemi",
+            "grup": "Cahiliye ve Siyer"
+          },
+          {
+            "ad": "Hz. Peygamber'in Savaşları",
+            "grup": "Cahiliye ve Siyer"
+          },
+          {
+            "ad": "Hulefâ-yi Râşidîn Dönemi",
+            "grup": "Hulefâ ve İslam Devletleri"
+          },
+          {
+            "ad": "Emeviler",
+            "grup": "Hulefâ ve İslam Devletleri"
+          },
+          {
+            "ad": "Abbasiler",
+            "grup": "Hulefâ ve İslam Devletleri"
+          },
+          {
+            "ad": "Endülüs Emevileri",
+            "grup": "Hulefâ ve İslam Devletleri"
+          },
+          {
+            "ad": "Fâtımîler ve Eyyûbîler",
+            "grup": "Hulefâ ve İslam Devletleri"
+          },
+          {
+            "ad": "Memlûkler",
+            "grup": "Hulefâ ve İslam Devletleri"
+          },
+          {
+            "ad": "Türk-İslam Devletleri (Karahanlı, Gazneli, Selçuklu)",
+            "grup": "Hulefâ ve İslam Devletleri"
+          },
+          {
+            "ad": "Osmanlı'da İslam",
+            "grup": "Osmanlı, Bilim ve Kültür"
+          },
+          {
+            "ad": "İslam Bilim ve Düşünce Tarihi",
+            "grup": "Osmanlı, Bilim ve Kültür"
+          },
+          {
+            "ad": "İslam Sanatı ve Kurumları (Vakıf, Medrese)",
+            "grup": "Osmanlı, Bilim ve Kültür"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: Felsefe ve Din Bilimleri",
+        "konular": [
+          {
+            "ad": "İslam Felsefesinin Doğuşu ve Kaynakları",
+            "grup": "İslam Felsefesi"
+          },
+          {
+            "ad": "Kindî, Fârâbî ve İbn Sînâ",
+            "grup": "İslam Felsefesi"
+          },
+          {
+            "ad": "Gazâlî ve Felsefe Eleştirisi",
+            "grup": "İslam Felsefesi"
+          },
+          {
+            "ad": "İbn Rüşd ve Endülüs Felsefesi",
+            "grup": "İslam Felsefesi"
+          },
+          {
+            "ad": "Din Felsefesi: Tanrı Düşüncesi",
+            "grup": "Din Felsefesi"
+          },
+          {
+            "ad": "Din Felsefesi: Kötülük Problemi",
+            "grup": "Din Felsefesi"
+          },
+          {
+            "ad": "Din Felsefesi: Din-Bilim ve Vahiy-Akıl İlişkisi",
+            "grup": "Din Felsefesi"
+          },
+          {
+            "ad": "Din Sosyolojisi: Temel Kavramlar ve Kuramlar",
+            "grup": "Din Sosyolojisi"
+          },
+          {
+            "ad": "Din Sosyolojisi: Din ve Toplumsal Değişme, Türkiye'de Din",
+            "grup": "Din Sosyolojisi"
+          },
+          {
+            "ad": "Din Psikolojisi: Dinî Gelişim ve Dindarlık",
+            "grup": "Din Psikolojisi"
+          },
+          {
+            "ad": "Din Psikolojisi: Dinî Tutum ve Yaşantı",
+            "grup": "Din Psikolojisi"
+          },
+          {
+            "ad": "Dinler Tarihi: Yöntem ve İlkel Dinler",
+            "grup": "Dinler Tarihi"
+          },
+          {
+            "ad": "Yahudilik",
+            "grup": "Dinler Tarihi"
+          },
+          {
+            "ad": "Hristiyanlık",
+            "grup": "Dinler Tarihi"
+          },
+          {
+            "ad": "Hint Dinleri",
+            "grup": "Dinler Tarihi"
+          },
+          {
+            "ad": "Çin ve Japon Dinleri",
+            "grup": "Dinler Tarihi"
+          },
+          {
+            "ad": "İran ve Eski Mezopotamya Dinleri",
+            "grup": "Dinler Tarihi"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: Din Eğitimi",
+        "konular": [
+          "Din Eğitiminin Temel Kavramları",
+          "Din Eğitimi Yöntemleri",
+          "DKAB Öğretim Programı",
+          "İHL Meslek Dersleri Programları",
+          "Gelişim Dönemlerinde Din Eğitimi",
+          "Aile ve Din Eğitimi",
+          "Din Öğretiminde Materyal Kullanımı",
+          "Din Eğitiminde Ölçme ve Değerlendirme"
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "ÖABT İlköğretim Matematik"
+    ],
+    "dersler": [
+      {
+        "ders": "ÖABT: Analiz",
+        "konular": [
+          {
+            "ad": "Gerçel Sayılar ve Özellikleri",
+            "grup": "Gerçel Sayılar, Diziler ve Seriler"
+          },
+          {
+            "ad": "Fonksiyonlar",
+            "grup": "Gerçel Sayılar, Diziler ve Seriler"
+          },
+          {
+            "ad": "Diziler ve Yakınsaklık",
+            "grup": "Gerçel Sayılar, Diziler ve Seriler"
+          },
+          {
+            "ad": "Seriler ve Yakınsaklık Testleri",
+            "grup": "Gerçel Sayılar, Diziler ve Seriler"
+          },
+          {
+            "ad": "Limit",
+            "grup": "Limit, Süreklilik ve Türev"
+          },
+          {
+            "ad": "Süreklilik",
+            "grup": "Limit, Süreklilik ve Türev"
+          },
+          {
+            "ad": "Türev ve Kuralları",
+            "grup": "Limit, Süreklilik ve Türev"
+          },
+          {
+            "ad": "Türevin Uygulamaları",
+            "grup": "Limit, Süreklilik ve Türev"
+          },
+          {
+            "ad": "Belirsiz İntegral",
+            "grup": "İntegral"
+          },
+          {
+            "ad": "Belirli İntegral",
+            "grup": "İntegral"
+          },
+          {
+            "ad": "İntegral Uygulamaları (Alan, Hacim, Yay Uzunluğu)",
+            "grup": "İntegral"
+          },
+          {
+            "ad": "Genelleştirilmiş İntegraller",
+            "grup": "İntegral"
+          },
+          {
+            "ad": "Kuvvet Serileri ve Taylor Serisi",
+            "grup": "Gerçel Sayılar, Diziler ve Seriler"
+          },
+          {
+            "ad": "Çok Değişkenli Fonksiyonlar",
+            "grup": "Çok Değişkenli Analiz"
+          },
+          {
+            "ad": "Kısmi Türevler",
+            "grup": "Çok Değişkenli Analiz"
+          },
+          {
+            "ad": "Katlı İntegraller",
+            "grup": "Çok Değişkenli Analiz"
+          },
+          {
+            "ad": "Vektör Analizi",
+            "grup": "Çok Değişkenli Analiz"
+          },
+          {
+            "ad": "Birinci Mertebe Diferansiyel Denklemler",
+            "grup": "Diferansiyel Denklemler"
+          },
+          {
+            "ad": "Yüksek Mertebe Lineer Diferansiyel Denklemler",
+            "grup": "Diferansiyel Denklemler"
+          },
+          {
+            "ad": "Karmaşık Sayılar",
+            "grup": "Karmaşık Analiz ve Topoloji"
+          },
+          {
+            "ad": "Karmaşık Fonksiyonlar",
+            "grup": "Karmaşık Analiz ve Topoloji"
+          },
+          {
+            "ad": "Metrik Uzaylar ve Topoloji Temelleri",
+            "grup": "Karmaşık Analiz ve Topoloji"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: Cebir",
+        "konular": [
+          {
+            "ad": "Mantık ve Kümeler",
+            "grup": "Mantık, Kümeler ve Bağıntılar"
+          },
+          {
+            "ad": "Bağıntılar",
+            "grup": "Mantık, Kümeler ve Bağıntılar"
+          },
+          {
+            "ad": "Fonksiyonlar",
+            "grup": "Mantık, Kümeler ve Bağıntılar"
+          },
+          {
+            "ad": "Doğal Sayılar ve Tümevarım",
+            "grup": "Sayılar Teorisi ve Polinomlar"
+          },
+          {
+            "ad": "Tam Sayılar ve Bölünebilme",
+            "grup": "Sayılar Teorisi ve Polinomlar"
+          },
+          {
+            "ad": "EBOB - EKOK ve Asal Sayılar",
+            "grup": "Sayılar Teorisi ve Polinomlar"
+          },
+          {
+            "ad": "Kongrüanslar",
+            "grup": "Sayılar Teorisi ve Polinomlar"
+          },
+          {
+            "ad": "Diophant Denklemleri",
+            "grup": "Sayılar Teorisi ve Polinomlar"
+          },
+          {
+            "ad": "Polinomlar",
+            "grup": "Sayılar Teorisi ve Polinomlar"
+          },
+          {
+            "ad": "Gruplar",
+            "grup": "Grup, Halka ve Cisimler"
+          },
+          {
+            "ad": "Alt Gruplar ve Bölüm Grupları",
+            "grup": "Grup, Halka ve Cisimler"
+          },
+          {
+            "ad": "Permütasyon Grupları",
+            "grup": "Grup, Halka ve Cisimler"
+          },
+          {
+            "ad": "Halkalar",
+            "grup": "Grup, Halka ve Cisimler"
+          },
+          {
+            "ad": "İdealler",
+            "grup": "Grup, Halka ve Cisimler"
+          },
+          {
+            "ad": "Cisimler",
+            "grup": "Grup, Halka ve Cisimler"
+          },
+          {
+            "ad": "Matrisler",
+            "grup": "Lineer Cebir"
+          },
+          {
+            "ad": "Determinantlar",
+            "grup": "Lineer Cebir"
+          },
+          {
+            "ad": "Lineer Denklem Sistemleri",
+            "grup": "Lineer Cebir"
+          },
+          {
+            "ad": "Vektör Uzayları",
+            "grup": "Lineer Cebir"
+          },
+          {
+            "ad": "Lineer Dönüşümler",
+            "grup": "Lineer Cebir"
+          },
+          {
+            "ad": "Özdeğer ve Özvektörler",
+            "grup": "Lineer Cebir"
+          },
+          {
+            "ad": "İç Çarpım Uzayları",
+            "grup": "Lineer Cebir"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: Geometri",
+        "konular": [
+          {
+            "ad": "Öklid Geometrisi Temelleri",
+            "grup": "Öklid Geometrisi"
+          },
+          {
+            "ad": "Üçgenler",
+            "grup": "Öklid Geometrisi"
+          },
+          {
+            "ad": "Çokgenler",
+            "grup": "Öklid Geometrisi"
+          },
+          {
+            "ad": "Çember ve Daire",
+            "grup": "Öklid Geometrisi"
+          },
+          {
+            "ad": "Benzerlik ve Alan",
+            "grup": "Öklid Geometrisi"
+          },
+          {
+            "ad": "Trigonometri",
+            "grup": "Öklid Geometrisi"
+          },
+          {
+            "ad": "Analitik Geometri (Doğru)",
+            "grup": "Analitik Geometri"
+          },
+          {
+            "ad": "Konikler (Çember, Elips, Parabol, Hiperbol)",
+            "grup": "Analitik Geometri"
+          },
+          {
+            "ad": "Vektörler ve Skaler Çarpım",
+            "grup": "Analitik Geometri"
+          },
+          {
+            "ad": "Uzayda Doğru ve Düzlem",
+            "grup": "Analitik Geometri"
+          },
+          {
+            "ad": "Katı Cisimler",
+            "grup": "Uzay ve Dönüşüm Geometrisi"
+          },
+          {
+            "ad": "Dönüşüm Geometrisi (Öteleme, Yansıma, Dönme)",
+            "grup": "Uzay ve Dönüşüm Geometrisi"
+          },
+          {
+            "ad": "Öklid Dışı Geometriler",
+            "grup": "Modern Geometri"
+          },
+          {
+            "ad": "Diferansiyel Geometri Temelleri",
+            "grup": "Modern Geometri"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: Uygulamalı Matematik",
+        "konular": [
+          {
+            "ad": "Mantık ve Kanıt Yöntemleri",
+            "grup": "Mantık ve Sayma"
+          },
+          {
+            "ad": "Sayma Yöntemleri",
+            "grup": "Mantık ve Sayma"
+          },
+          {
+            "ad": "Permütasyon ve Kombinasyon",
+            "grup": "Mantık ve Sayma"
+          },
+          {
+            "ad": "Olasılık",
+            "grup": "Olasılık ve İstatistik"
+          },
+          {
+            "ad": "Rastgele Değişkenler ve Dağılımlar",
+            "grup": "Olasılık ve İstatistik"
+          },
+          {
+            "ad": "İstatistik (Merkezi Eğilim ve Yayılım)",
+            "grup": "Olasılık ve İstatistik"
+          },
+          {
+            "ad": "Regresyon ve Korelasyon",
+            "grup": "Olasılık ve İstatistik"
+          },
+          {
+            "ad": "Hipotez Testleri ve Güven Aralıkları",
+            "grup": "Olasılık ve İstatistik"
+          },
+          {
+            "ad": "Sayısal Analiz: Kök Bulma ve Enterpolasyon",
+            "grup": "Sayısal Analiz ve Optimizasyon"
+          },
+          {
+            "ad": "Sayısal Analiz: Sayısal Türev ve İntegral",
+            "grup": "Sayısal Analiz ve Optimizasyon"
+          },
+          {
+            "ad": "Lineer Programlama",
+            "grup": "Sayısal Analiz ve Optimizasyon"
+          },
+          {
+            "ad": "Graf Teorisi",
+            "grup": "Sayısal Analiz ve Optimizasyon"
+          },
+          {
+            "ad": "Matematik Tarihi",
+            "grup": "Matematik Tarihi"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "ÖABT Fen Bilimleri"
+    ],
+    "dersler": [
+      {
+        "ders": "ÖABT: Fizik",
+        "konular": [
+          {
+            "ad": "Fizik ve Ölçme, Vektörler",
+            "grup": "Mekanik"
+          },
+          {
+            "ad": "Bir ve İki Boyutta Hareket",
+            "grup": "Mekanik"
+          },
+          {
+            "ad": "Newton'un Hareket Yasaları",
+            "grup": "Mekanik"
+          },
+          {
+            "ad": "İş, Enerji ve Güç",
+            "grup": "Mekanik"
+          },
+          {
+            "ad": "İtme ve Momentum",
+            "grup": "Mekanik"
+          },
+          {
+            "ad": "Dönme Hareketi ve Tork",
+            "grup": "Mekanik"
+          },
+          {
+            "ad": "Basit Harmonik Hareket",
+            "grup": "Mekanik"
+          },
+          {
+            "ad": "Kütle Çekim",
+            "grup": "Mekanik"
+          },
+          {
+            "ad": "Elektrik Yükleri ve Coulomb Yasası",
+            "grup": "Elektrik ve Manyetizma"
+          },
+          {
+            "ad": "Elektrik Alan ve Potansiyel",
+            "grup": "Elektrik ve Manyetizma"
+          },
+          {
+            "ad": "Sığa ve Dielektrikler",
+            "grup": "Elektrik ve Manyetizma"
+          },
+          {
+            "ad": "Akım, Direnç ve DC Devreler",
+            "grup": "Elektrik ve Manyetizma"
+          },
+          {
+            "ad": "Manyetik Alan ve Kuvvetler",
+            "grup": "Elektrik ve Manyetizma"
+          },
+          {
+            "ad": "Elektromanyetik İndüksiyon",
+            "grup": "Elektrik ve Manyetizma"
+          },
+          {
+            "ad": "Alternatif Akım",
+            "grup": "Elektrik ve Manyetizma"
+          },
+          {
+            "ad": "Maxwell Denklemleri ve Elektromanyetik Dalgalar",
+            "grup": "Elektrik ve Manyetizma"
+          },
+          {
+            "ad": "Katıların Esneklik Özellikleri",
+            "grup": "Maddenin Özellikleri ve Isı"
+          },
+          {
+            "ad": "Akışkanlar Statiği ve Dinamiği",
+            "grup": "Maddenin Özellikleri ve Isı"
+          },
+          {
+            "ad": "Sıcaklık ve Isı",
+            "grup": "Maddenin Özellikleri ve Isı"
+          },
+          {
+            "ad": "Isıl Genleşme",
+            "grup": "Maddenin Özellikleri ve Isı"
+          },
+          {
+            "ad": "Isı Aktarımı",
+            "grup": "Maddenin Özellikleri ve Isı"
+          },
+          {
+            "ad": "Gazların Kinetik Teorisi",
+            "grup": "Maddenin Özellikleri ve Isı"
+          },
+          {
+            "ad": "Termodinamik Yasalar",
+            "grup": "Maddenin Özellikleri ve Isı"
+          },
+          {
+            "ad": "Mekanik Dalgalar",
+            "grup": "Dalgalar ve Optik"
+          },
+          {
+            "ad": "Ses Dalgaları",
+            "grup": "Dalgalar ve Optik"
+          },
+          {
+            "ad": "Yansıma ve Kırılma",
+            "grup": "Dalgalar ve Optik"
+          },
+          {
+            "ad": "Aynalar ve Mercekler",
+            "grup": "Dalgalar ve Optik"
+          },
+          {
+            "ad": "Girişim ve Kırınım",
+            "grup": "Dalgalar ve Optik"
+          },
+          {
+            "ad": "Polarizasyon",
+            "grup": "Dalgalar ve Optik"
+          },
+          {
+            "ad": "Optik Aletler",
+            "grup": "Dalgalar ve Optik"
+          },
+          {
+            "ad": "Özel Görelilik",
+            "grup": "Modern Fizik"
+          },
+          {
+            "ad": "Kuantum Fiziğinin Doğuşu (Siyah Cisim, Fotoelektrik, Compton)",
+            "grup": "Modern Fizik"
+          },
+          {
+            "ad": "Atom Modelleri",
+            "grup": "Modern Fizik"
+          },
+          {
+            "ad": "Dalga-Parçacık İkiliği",
+            "grup": "Modern Fizik"
+          },
+          {
+            "ad": "Kuantum Mekaniğine Giriş",
+            "grup": "Modern Fizik"
+          },
+          {
+            "ad": "Çekirdek Fiziği ve Radyoaktivite",
+            "grup": "Modern Fizik"
+          },
+          {
+            "ad": "Parçacık Fiziğine Giriş",
+            "grup": "Modern Fizik"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: Kimya",
+        "konular": [
+          {
+            "ad": "Madde ve Ölçme",
+            "grup": "Genel Kimya"
+          },
+          {
+            "ad": "Atom Yapısı ve Periyodik Sistem",
+            "grup": "Genel Kimya"
+          },
+          {
+            "ad": "Kimyasal Bağlar",
+            "grup": "Genel Kimya"
+          },
+          {
+            "ad": "Mol Kavramı ve Stokiyometri",
+            "grup": "Genel Kimya"
+          },
+          {
+            "ad": "Gazlar",
+            "grup": "Genel Kimya"
+          },
+          {
+            "ad": "Sıvılar ve Katılar",
+            "grup": "Genel Kimya"
+          },
+          {
+            "ad": "Çözeltiler",
+            "grup": "Genel Kimya"
+          },
+          {
+            "ad": "Kimyasal Denge",
+            "grup": "Genel Kimya"
+          },
+          {
+            "ad": "Asit-Baz",
+            "grup": "Genel Kimya"
+          },
+          {
+            "ad": "Tepkime Hızı",
+            "grup": "Genel Kimya"
+          },
+          {
+            "ad": "Hata ve İstatistik",
+            "grup": "Analitik Kimya"
+          },
+          {
+            "ad": "Titrimetri (Asit-Baz, Çöktürme, Kompleksometri, Redoks)",
+            "grup": "Analitik Kimya"
+          },
+          {
+            "ad": "Gravimetri",
+            "grup": "Analitik Kimya"
+          },
+          {
+            "ad": "Elektroanalitik Yöntemler",
+            "grup": "Analitik Kimya"
+          },
+          {
+            "ad": "Spektroskopik Yöntemler",
+            "grup": "Analitik Kimya"
+          },
+          {
+            "ad": "Kromatografik Yöntemler",
+            "grup": "Analitik Kimya"
+          },
+          {
+            "ad": "Atomun Elektronik Yapısı ve Periyodik Özellikler",
+            "grup": "Anorganik Kimya"
+          },
+          {
+            "ad": "Bağ Teorileri",
+            "grup": "Anorganik Kimya"
+          },
+          {
+            "ad": "Katıhâl Kimyası",
+            "grup": "Anorganik Kimya"
+          },
+          {
+            "ad": "Asit-Baz Kavramları",
+            "grup": "Anorganik Kimya"
+          },
+          {
+            "ad": "Ana Grup Elementleri",
+            "grup": "Anorganik Kimya"
+          },
+          {
+            "ad": "Geçiş Elementleri ve Koordinasyon Bileşikleri",
+            "grup": "Anorganik Kimya"
+          },
+          {
+            "ad": "Alkanlar, Alkenler, Alkinler",
+            "grup": "Organik Kimya"
+          },
+          {
+            "ad": "Aromatik Bileşikler",
+            "grup": "Organik Kimya"
+          },
+          {
+            "ad": "Alkil Halojenürler",
+            "grup": "Organik Kimya"
+          },
+          {
+            "ad": "Alkoller, Eterler",
+            "grup": "Organik Kimya"
+          },
+          {
+            "ad": "Aldehit ve Ketonlar",
+            "grup": "Organik Kimya"
+          },
+          {
+            "ad": "Karboksilik Asitler ve Türevleri",
+            "grup": "Organik Kimya"
+          },
+          {
+            "ad": "Aminler",
+            "grup": "Organik Kimya"
+          },
+          {
+            "ad": "Stereokimya",
+            "grup": "Organik Kimya"
+          },
+          {
+            "ad": "Reaksiyon Mekanizmaları",
+            "grup": "Organik Kimya"
+          },
+          {
+            "ad": "Biyomoleküller",
+            "grup": "Organik Kimya"
+          },
+          {
+            "ad": "Termodinamiğin Yasaları",
+            "grup": "Fizikokimya"
+          },
+          {
+            "ad": "Termokimya",
+            "grup": "Fizikokimya"
+          },
+          {
+            "ad": "Faz Dengeleri",
+            "grup": "Fizikokimya"
+          },
+          {
+            "ad": "Çözelti Termodinamiği",
+            "grup": "Fizikokimya"
+          },
+          {
+            "ad": "Kimyasal Kinetik",
+            "grup": "Fizikokimya"
+          },
+          {
+            "ad": "Elektrokimya",
+            "grup": "Fizikokimya"
+          },
+          {
+            "ad": "Kuantum Kimyasına Giriş",
+            "grup": "Fizikokimya"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: Biyoloji",
+        "konular": [
+          {
+            "ad": "Hücre Yapısı",
+            "grup": "Hücre ve Metabolizma"
+          },
+          {
+            "ad": "Hücre Zarı ve Madde Taşınımı",
+            "grup": "Hücre ve Metabolizma"
+          },
+          {
+            "ad": "Enzimler",
+            "grup": "Hücre ve Metabolizma"
+          },
+          {
+            "ad": "Hücresel Solunum",
+            "grup": "Hücre ve Metabolizma"
+          },
+          {
+            "ad": "Fotosentez",
+            "grup": "Hücre ve Metabolizma"
+          },
+          {
+            "ad": "Hücre Bölünmeleri",
+            "grup": "Hücre ve Metabolizma"
+          },
+          {
+            "ad": "Bitki Dokuları",
+            "grup": "Bitki Biyolojisi"
+          },
+          {
+            "ad": "Kök, Gövde ve Yaprak",
+            "grup": "Bitki Biyolojisi"
+          },
+          {
+            "ad": "Bitkilerde Madde Taşınımı",
+            "grup": "Bitki Biyolojisi"
+          },
+          {
+            "ad": "Bitkilerde Üreme",
+            "grup": "Bitki Biyolojisi"
+          },
+          {
+            "ad": "Bitki Hormonları ve Büyüme",
+            "grup": "Bitki Biyolojisi"
+          },
+          {
+            "ad": "Sindirim Sistemi",
+            "grup": "İnsan ve Hayvan Biyolojisi"
+          },
+          {
+            "ad": "Dolaşım ve Bağışıklık",
+            "grup": "İnsan ve Hayvan Biyolojisi"
+          },
+          {
+            "ad": "Solunum Sistemi",
+            "grup": "İnsan ve Hayvan Biyolojisi"
+          },
+          {
+            "ad": "Boşaltım Sistemi",
+            "grup": "İnsan ve Hayvan Biyolojisi"
+          },
+          {
+            "ad": "Sinir Sistemi",
+            "grup": "İnsan ve Hayvan Biyolojisi"
+          },
+          {
+            "ad": "Endokrin Sistem",
+            "grup": "İnsan ve Hayvan Biyolojisi"
+          },
+          {
+            "ad": "Duyu Organları",
+            "grup": "İnsan ve Hayvan Biyolojisi"
+          },
+          {
+            "ad": "Destek ve Hareket Sistemi",
+            "grup": "İnsan ve Hayvan Biyolojisi"
+          },
+          {
+            "ad": "Üreme ve Embriyonik Gelişim",
+            "grup": "İnsan ve Hayvan Biyolojisi"
+          },
+          {
+            "ad": "Hayvan Doku ve Sistemleri Karşılaştırması",
+            "grup": "İnsan ve Hayvan Biyolojisi"
+          },
+          {
+            "ad": "Ekosistem ve Enerji Akışı",
+            "grup": "Ekoloji"
+          },
+          {
+            "ad": "Madde Döngüleri",
+            "grup": "Ekoloji"
+          },
+          {
+            "ad": "Populasyon Ekolojisi",
+            "grup": "Ekoloji"
+          },
+          {
+            "ad": "Komünite Ekolojisi",
+            "grup": "Ekoloji"
+          },
+          {
+            "ad": "Biyomlar",
+            "grup": "Ekoloji"
+          },
+          {
+            "ad": "Çevre Sorunları",
+            "grup": "Ekoloji"
+          },
+          {
+            "ad": "Sınıflandırma İlkeleri",
+            "grup": "Sistematik"
+          },
+          {
+            "ad": "Bakteriler ve Arkeler",
+            "grup": "Sistematik"
+          },
+          {
+            "ad": "Protistler",
+            "grup": "Sistematik"
+          },
+          {
+            "ad": "Mantarlar",
+            "grup": "Sistematik"
+          },
+          {
+            "ad": "Bitkiler Âlemi",
+            "grup": "Sistematik"
+          },
+          {
+            "ad": "Hayvanlar Âlemi",
+            "grup": "Sistematik"
+          },
+          {
+            "ad": "Virüsler",
+            "grup": "Sistematik"
+          },
+          {
+            "ad": "Mendel Genetiği",
+            "grup": "Genetik ve Evrim"
+          },
+          {
+            "ad": "Kalıtımın Kromozom Teorisi",
+            "grup": "Genetik ve Evrim"
+          },
+          {
+            "ad": "Eşeye Bağlı Kalıtım",
+            "grup": "Genetik ve Evrim"
+          },
+          {
+            "ad": "DNA ve Replikasyon",
+            "grup": "Genetik ve Evrim"
+          },
+          {
+            "ad": "Protein Sentezi",
+            "grup": "Genetik ve Evrim"
+          },
+          {
+            "ad": "Gen Düzenlenmesi",
+            "grup": "Genetik ve Evrim"
+          },
+          {
+            "ad": "Mutasyonlar",
+            "grup": "Genetik ve Evrim"
+          },
+          {
+            "ad": "Biyoteknoloji ve Genetik Mühendisliği",
+            "grup": "Genetik ve Evrim"
+          },
+          {
+            "ad": "Populasyon Genetiği ve Evrim",
+            "grup": "Genetik ve Evrim"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: Jeoloji, Astronomi ve Çevre Bilimi",
+        "konular": [
+          "Yer'in Yapısı ve Levha Tektoniği",
+          "Mineraller ve Kayaçlar",
+          "Jeolojik Zamanlar",
+          "Güneş Sistemi",
+          "Yıldızlar ve Galaksiler",
+          "Evrenin Oluşumu",
+          "Çevre Sorunları ve Sürdürülebilirlik"
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "ÖABT Sosyal Bilgiler"
+    ],
+    "dersler": [
+      {
+        "ders": "ÖABT: Tarih",
+        "konular": [
+          {
+            "ad": "Kuruluş Dönemi",
+            "grup": "Osmanlı Tarihi"
+          },
+          {
+            "ad": "Fetret ve Yükselme Dönemi",
+            "grup": "Osmanlı Tarihi"
+          },
+          {
+            "ad": "Klasik Dönem Kurumları",
+            "grup": "Osmanlı Tarihi"
+          },
+          {
+            "ad": "Duraklama Dönemi",
+            "grup": "Osmanlı Tarihi"
+          },
+          {
+            "ad": "Gerileme Dönemi",
+            "grup": "Osmanlı Tarihi"
+          },
+          {
+            "ad": "Tanzimat ve Islahat",
+            "grup": "Osmanlı Tarihi"
+          },
+          {
+            "ad": "I. ve II. Meşrutiyet",
+            "grup": "Osmanlı Tarihi"
+          },
+          {
+            "ad": "Osmanlı'nın Yıkılış Dönemi",
+            "grup": "Osmanlı Tarihi"
+          },
+          {
+            "ad": "Millî Mücadele Hazırlık Dönemi",
+            "grup": "Türkiye Cumhuriyeti Tarihi"
+          },
+          {
+            "ad": "Kurtuluş Savaşı ve Lozan",
+            "grup": "Türkiye Cumhuriyeti Tarihi"
+          },
+          {
+            "ad": "Cumhuriyetin İlanı ve İnkılaplar",
+            "grup": "Türkiye Cumhuriyeti Tarihi"
+          },
+          {
+            "ad": "Tek Parti Dönemi",
+            "grup": "Türkiye Cumhuriyeti Tarihi"
+          },
+          {
+            "ad": "Çok Partili Hayata Geçiş",
+            "grup": "Türkiye Cumhuriyeti Tarihi"
+          },
+          {
+            "ad": "1960-1980 Dönemi",
+            "grup": "Türkiye Cumhuriyeti Tarihi"
+          },
+          {
+            "ad": "1980 Sonrası Türkiye",
+            "grup": "Türkiye Cumhuriyeti Tarihi"
+          },
+          {
+            "ad": "Türk Dış Politikası",
+            "grup": "Türkiye Cumhuriyeti Tarihi"
+          },
+          {
+            "ad": "Hunlar",
+            "grup": "İslamiyet Öncesi Türk Tarihi"
+          },
+          {
+            "ad": "Göktürkler",
+            "grup": "İslamiyet Öncesi Türk Tarihi"
+          },
+          {
+            "ad": "Uygurlar",
+            "grup": "İslamiyet Öncesi Türk Tarihi"
+          },
+          {
+            "ad": "Avrupa Hunları, Avarlar, Hazarlar",
+            "grup": "İslamiyet Öncesi Türk Tarihi"
+          },
+          {
+            "ad": "Türk Kültür ve Medeniyeti",
+            "grup": "İslamiyet Öncesi Türk Tarihi"
+          },
+          {
+            "ad": "Cahiliye ve İslam'ın Doğuşu",
+            "grup": "İslam Tarihi"
+          },
+          {
+            "ad": "Hulefâ-yi Râşidîn",
+            "grup": "İslam Tarihi"
+          },
+          {
+            "ad": "Emeviler",
+            "grup": "İslam Tarihi"
+          },
+          {
+            "ad": "Abbasiler",
+            "grup": "İslam Tarihi"
+          },
+          {
+            "ad": "Karahanlılar ve Gazneliler",
+            "grup": "Türk-İslam Devletleri ve Beylikler"
+          },
+          {
+            "ad": "Büyük Selçuklular",
+            "grup": "Türk-İslam Devletleri ve Beylikler"
+          },
+          {
+            "ad": "Anadolu Selçuklu Devleti ve Beylikler",
+            "grup": "Türk-İslam Devletleri ve Beylikler"
+          },
+          {
+            "ad": "Moğollar ve İlhanlılar",
+            "grup": "Türk-İslam Devletleri ve Beylikler"
+          },
+          {
+            "ad": "Memlûkler ve Eyyûbîler",
+            "grup": "Türk-İslam Devletleri ve Beylikler"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: Coğrafya",
+        "konular": [
+          {
+            "ad": "Jeomorfoloji (İç ve Dış Kuvvetler)",
+            "grup": "Fiziki Coğrafya"
+          },
+          {
+            "ad": "Klimatoloji",
+            "grup": "Fiziki Coğrafya"
+          },
+          {
+            "ad": "Hidrografya",
+            "grup": "Fiziki Coğrafya"
+          },
+          {
+            "ad": "Biyocoğrafya",
+            "grup": "Fiziki Coğrafya"
+          },
+          {
+            "ad": "Toprak Coğrafyası",
+            "grup": "Fiziki Coğrafya"
+          },
+          {
+            "ad": "Harita Bilgisi",
+            "grup": "Fiziki Coğrafya"
+          },
+          {
+            "ad": "Türkiye Fiziki Coğrafyası",
+            "grup": "Fiziki Coğrafya"
+          },
+          {
+            "ad": "Nüfus Coğrafyası",
+            "grup": "Nüfus ve Yerleşme"
+          },
+          {
+            "ad": "Göç",
+            "grup": "Nüfus ve Yerleşme"
+          },
+          {
+            "ad": "Yerleşme Coğrafyası",
+            "grup": "Nüfus ve Yerleşme"
+          },
+          {
+            "ad": "Tarım Coğrafyası",
+            "grup": "Ekonomik Coğrafya"
+          },
+          {
+            "ad": "Sanayi Coğrafyası",
+            "grup": "Ekonomik Coğrafya"
+          },
+          {
+            "ad": "Ulaşım ve Ticaret Coğrafyası",
+            "grup": "Ekonomik Coğrafya"
+          },
+          {
+            "ad": "Turizm Coğrafyası",
+            "grup": "Ekonomik Coğrafya"
+          },
+          {
+            "ad": "Enerji ve Madenler",
+            "grup": "Ekonomik Coğrafya"
+          },
+          {
+            "ad": "Türkiye Beşerî ve Ekonomik Coğrafyası",
+            "grup": "Ekonomik Coğrafya"
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: Siyaset Bilimi",
+        "konular": [
+          "Siyaset Biliminin Temel Kavramları",
+          "Devlet ve İktidar",
+          "Anayasa ve Vatandaşlık",
+          "Siyasal Rejimler ve Seçim Sistemleri",
+          "Uluslararası İlişkiler ve Kuruluşlar"
+        ]
+      },
+      {
+        "ders": "ÖABT: Sosyal Bilgilerin Temelleri",
+        "konular": [
+          "Sosyal Bilgilerin Temelleri",
+          "Bilim, Teknoloji ve Toplum",
+          "Sosyal Antropoloji ve Medeniyet Tarihi",
+          {
+            "ad": "Ekonomi",
+            "eski": [
+              "İktisat"
+            ]
+          },
+          "İnsan İlişkileri ve İletişim",
+          "Sosyoloji",
+          "Sosyal Proje Geliştirme"
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "ÖABT Türkçe"
+    ],
+    "dersler": [
+      {
+        "ders": "ÖABT: Anlama ve Anlatım Teknikleri",
+        "konular": [
+          "Sözcükte ve Cümlede Anlam",
+          "Paragraf Bilgisi",
+          "Anlatım Biçimleri",
+          "Düşünceyi Geliştirme Yolları",
+          "Yazılı ve Sözlü Anlatım Türleri",
+          "Kompozisyon Bilgisi"
+        ]
+      },
+      {
+        "ders": "ÖABT: Dil Bilgisi ve Dil Bilimi",
+        "konular": [
+          "Ses Bilgisi",
+          "Yazım ve Noktalama",
+          "Sözcükte Yapı",
+          "Sözcük Türleri",
+          "Fiiller ve Fiilimsiler",
+          "Cümle Bilgisi",
+          "Anlatım Bozuklukları",
+          "Dil Bilimi Temel Kavramları",
+          "Türkçenin Tarihî Gelişimi"
+        ]
+      },
+      {
+        "ders": "ÖABT: Çocuk Edebiyatı",
+        "konular": [
+          "Çocuk Edebiyatının Temel Kavramları",
+          "Çocuk Edebiyatı Türleri",
+          "Türkiye'de Çocuk Edebiyatı",
+          "Çocuk Kitabı Değerlendirme"
+        ]
+      },
+      {
+        "ders": "ÖABT: Halk Edebiyatı",
+        "konular": [
+          "Anonim Halk Edebiyatı",
+          "Âşık Edebiyatı",
+          "Dinî-Tasavvufi Halk Edebiyatı",
+          "Halk Hikâyeleri ve Destanlar",
+          "Halk Biliminin Temel Kavramları"
+        ]
+      },
+      {
+        "ders": "ÖABT: Eski Türk Edebiyatı",
+        "konular": [
+          "Nazım Biçimleri ve Ölçü (Aruz)",
+          "Divan Şiiri Temsilcileri",
+          "Mesnevi ve Nesir",
+          "Divan Edebiyatı Şairleri ve Eserleri"
+        ]
+      },
+      {
+        "ders": "ÖABT: Yeni Türk Edebiyatı",
+        "konular": [
+          "Tanzimat Edebiyatı",
+          "Servet-i Fünun",
+          "Fecr-i Âtî ve Millî Edebiyat",
+          "Cumhuriyet Dönemi Şiiri",
+          "Cumhuriyet Dönemi Roman ve Hikâyesi",
+          "Tiyatro",
+          "Çağdaş Türk Edebiyatı Akımları"
+        ]
+      },
+      {
+        "ders": "ÖABT: Edebiyat Bilgisi ve Kuramları",
+        "konular": [
+          "Edebiyatın Temel Kavramları",
+          "Edebî Türler",
+          "Söz Sanatları",
+          "Edebiyat Akımları",
+          "Edebiyat Kuramları ve Eleştiri"
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "ÖABT Türk Dili ve Edebiyatı"
+    ],
+    "dersler": [
+      {
+        "ders": "ÖABT: Eski ve Yeni Türk Dili",
+        "konular": [
+          "Türk Dilinin Tarihî Dönemleri",
+          "Eski Türkçe",
+          "Orta Türkçe",
+          "Eski Anadolu Türkçesi",
+          "Ses Bilgisi",
+          "Biçim Bilgisi",
+          "Cümle Bilgisi",
+          "Anlam Bilgisi",
+          "Türk Lehçeleri"
+        ]
+      },
+      {
+        "ders": "ÖABT: Türk Halk Edebiyatı",
+        "konular": [
+          "Anonim Halk Edebiyatı",
+          "Âşık Edebiyatı",
+          "Dinî-Tasavvufi Halk Edebiyatı",
+          "Halk Hikâyeleri",
+          "Destanlar",
+          "Halk Biliminin Kavramları"
+        ]
+      },
+      {
+        "ders": "ÖABT: Eski Türk Edebiyatı",
+        "konular": [
+          "İslamiyet Öncesi Türk Edebiyatı",
+          "Karahanlı ve Harezm Dönemi",
+          "Divan Şiiri: Nazım Biçimleri",
+          "Divan Şiiri: Şairler ve Eserler",
+          "Mesnevi",
+          "Divan Nesri"
+        ]
+      },
+      {
+        "ders": "ÖABT: Yeni Türk Edebiyatı",
+        "konular": [
+          "Tanzimat",
+          "Servet-i Fünun",
+          "Fecr-i Âtî",
+          "Millî Edebiyat",
+          "Cumhuriyet Dönemi Şiiri",
+          "Cumhuriyet Dönemi Roman",
+          "Cumhuriyet Dönemi Hikâye",
+          "Tiyatro",
+          "1980 Sonrası Edebiyat"
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "ÖABT Tarih"
+    ],
+    "dersler": [
+      {
+        "ders": "ÖABT: Tarih Metodolojisi",
+        "konular": [
+          "Tarih Bilimi ve Yöntemi",
+          "Kaynaklar ve Yardımcı Bilimler",
+          "Tarih Yazıcılığı"
+        ]
+      },
+      {
+        "ders": "ÖABT: Osmanlı Türkçesi",
+        "konular": [
+          "Osmanlı Türkçesi Alfabesi ve Yazım",
+          "Osmanlı Türkçesi Okuma Metinleri",
+          "Resmî Belgeler ve Diplomatik"
+        ]
+      },
+      {
+        "ders": "ÖABT: Eski Çağ Tarihi",
+        "konular": [
+          {
+            "ad": "Eski Mısır ve Mezopotamya",
+            "eski": [
+              "ÖABT: İlk Çağ Tarihi|Eski Mısır ve Mezopotamya"
+            ]
+          },
+          {
+            "ad": "Anadolu Uygarlıkları",
+            "eski": [
+              "ÖABT: İlk Çağ Tarihi|Anadolu Uygarlıkları"
+            ]
+          },
+          {
+            "ad": "Eski Yunan",
+            "eski": [
+              "ÖABT: İlk Çağ Tarihi|Eski Yunan"
+            ]
+          },
+          {
+            "ad": "Roma ve Bizans",
+            "eski": [
+              "ÖABT: İlk Çağ Tarihi|Roma ve Bizans"
+            ]
+          }
+        ]
+      },
+      {
+        "ders": "ÖABT: İlk Türk Devletleri Tarihi",
+        "konular": [
+          "Hunlar",
+          "Göktürkler",
+          "Uygurlar",
+          "Avrupa Hunları, Avarlar, Hazarlar",
+          "Türk Kültür ve Medeniyeti"
+        ]
+      },
+      {
+        "ders": "ÖABT: Orta Çağ İslam Tarihi",
+        "konular": [
+          "Cahiliye ve İslam'ın Doğuşu",
+          "Hulefâ-yi Râşidîn",
+          "Emeviler",
+          "Abbasiler",
+          "Karahanlılar ve Gazneliler",
+          "Büyük Selçuklular",
+          "Anadolu Selçuklu Devleti ve Beylikler",
+          "Moğollar ve İlhanlılar",
+          "Memlûkler ve Eyyûbîler"
+        ]
+      },
+      {
+        "ders": "ÖABT: Osmanlı Tarihi",
+        "konular": [
+          "Kuruluş Dönemi",
+          "Fetret ve Yükselme Dönemi",
+          "Klasik Dönem Kurumları",
+          "Duraklama Dönemi",
+          "Gerileme Dönemi",
+          "Tanzimat ve Islahat",
+          "I. ve II. Meşrutiyet",
+          "Osmanlı'nın Yıkılış Dönemi"
+        ]
+      },
+      {
+        "ders": "ÖABT: Türkiye Cumhuriyeti Tarihi",
+        "konular": [
+          "Millî Mücadele Hazırlık Dönemi",
+          "Kurtuluş Savaşı ve Lozan",
+          "Cumhuriyetin İlanı ve İnkılaplar",
+          "Tek Parti Dönemi",
+          "Çok Partili Hayata Geçiş",
+          "1960-1980 Dönemi",
+          "1980 Sonrası Türkiye",
+          "Türk Dış Politikası"
+        ]
+      },
+      {
+        "ders": "ÖABT: Orta Çağdan 20. Yüzyıla Dünya Tarihi",
+        "konular": [
+          "Orta Çağ Avrupası",
+          "Rönesans ve Reform",
+          "Coğrafi Keşifler",
+          "Aydınlanma ve Fransız Devrimi",
+          "Sanayi Devrimi",
+          "19. Yüzyıl Avrupa ve Milliyetçilik",
+          "Sömürgecilik"
+        ]
+      },
+      {
+        "ders": "ÖABT: 20. Yüzyıl Türk ve Dünya Tarihi",
+        "konular": [
+          "I. Dünya Savaşı",
+          "İki Savaş Arası Dönem",
+          "II. Dünya Savaşı",
+          "Soğuk Savaş",
+          "Soğuk Savaş Sonrası Dünya",
+          "Kıbrıs ve Balkanlar"
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "ÖABT Coğrafya"
+    ],
+    "dersler": [
+      {
+        "ders": "ÖABT: Fiziki Coğrafya",
+        "konular": [
+          "Jeomorfoloji (İç ve Dış Kuvvetler)",
+          "Klimatoloji",
+          "Hidrografya",
+          "Biyocoğrafya",
+          "Toprak Coğrafyası",
+          "Harita Bilgisi",
+          "Türkiye Fiziki Coğrafyası"
+        ]
+      },
+      {
+        "ders": "ÖABT: Beşerî ve Ekonomik Coğrafya",
+        "konular": [
+          "Nüfus Coğrafyası",
+          "Göç",
+          "Yerleşme Coğrafyası",
+          "Tarım Coğrafyası",
+          "Sanayi Coğrafyası",
+          "Ulaşım ve Ticaret Coğrafyası",
+          "Turizm Coğrafyası",
+          "Enerji ve Madenler",
+          "Türkiye Beşerî ve Ekonomik Coğrafyası"
+        ]
+      },
+      {
+        "ders": "ÖABT: Kıtalar ve Ülkeler Coğrafyası",
+        "konular": [
+          "Avrupa",
+          "Asya",
+          "Afrika",
+          "Kuzey ve Güney Amerika",
+          "Okyanusya ve Kutuplar",
+          "Türkiye'nin Coğrafi Bölgeleri",
+          "Jeopolitik"
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "ÖABT Fizik"
+    ],
+    "dersler": [
+      {
+        "ders": "ÖABT: Mekanik",
+        "konular": [
+          "Fizik ve Ölçme, Vektörler",
+          "Bir ve İki Boyutta Hareket",
+          "Newton'un Hareket Yasaları",
+          "İş, Enerji ve Güç",
+          "İtme ve Momentum",
+          "Dönme Hareketi ve Tork",
+          "Basit Harmonik Hareket",
+          "Kütle Çekim"
+        ]
+      },
+      {
+        "ders": "ÖABT: Elektrik ve Manyetizma",
+        "konular": [
+          "Elektrik Yükleri ve Coulomb Yasası",
+          "Elektrik Alan ve Potansiyel",
+          "Sığa ve Dielektrikler",
+          "Akım, Direnç ve DC Devreler",
+          "Manyetik Alan ve Kuvvetler",
+          "Elektromanyetik İndüksiyon",
+          "Alternatif Akım",
+          "Maxwell Denklemleri ve Elektromanyetik Dalgalar"
+        ]
+      },
+      {
+        "ders": "ÖABT: Maddenin Mekanik ve Isıl Özellikleri",
+        "konular": [
+          "Katıların Esneklik Özellikleri",
+          "Akışkanlar Statiği ve Dinamiği",
+          "Sıcaklık ve Isı",
+          "Isıl Genleşme",
+          "Isı Aktarımı",
+          "Gazların Kinetik Teorisi",
+          "Termodinamik Yasalar"
+        ]
+      },
+      {
+        "ders": "ÖABT: Dalgalar ve Optik",
+        "konular": [
+          "Mekanik Dalgalar",
+          "Ses Dalgaları",
+          "Yansıma ve Kırılma",
+          "Aynalar ve Mercekler",
+          "Girişim ve Kırınım",
+          "Polarizasyon",
+          "Optik Aletler"
+        ]
+      },
+      {
+        "ders": "ÖABT: Modern Fizik",
+        "konular": [
+          "Özel Görelilik",
+          "Kuantum Fiziğinin Doğuşu (Siyah Cisim, Fotoelektrik, Compton)",
+          "Atom Modelleri",
+          "Dalga-Parçacık İkiliği",
+          "Kuantum Mekaniğine Giriş",
+          "Çekirdek Fiziği ve Radyoaktivite",
+          "Parçacık Fiziğine Giriş"
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "ÖABT Kimya"
+    ],
+    "dersler": [
+      {
+        "ders": "ÖABT: Temel Kimya",
+        "konular": [
+          "Madde ve Ölçme",
+          "Atom Yapısı ve Periyodik Sistem",
+          "Kimyasal Bağlar",
+          "Mol Kavramı ve Stokiyometri",
+          "Gazlar",
+          "Sıvılar ve Katılar",
+          "Çözeltiler",
+          "Kimyasal Denge",
+          "Asit-Baz",
+          "Tepkime Hızı"
+        ]
+      },
+      {
+        "ders": "ÖABT: Analitik Kimya",
+        "konular": [
+          "Hata ve İstatistik",
+          "Titrimetri (Asit-Baz, Çöktürme, Kompleksometri, Redoks)",
+          "Gravimetri",
+          "Elektroanalitik Yöntemler",
+          "Spektroskopik Yöntemler",
+          "Kromatografik Yöntemler"
+        ]
+      },
+      {
+        "ders": "ÖABT: Anorganik Kimya",
+        "konular": [
+          "Atomun Elektronik Yapısı ve Periyodik Özellikler",
+          "Bağ Teorileri",
+          "Katıhâl Kimyası",
+          "Asit-Baz Kavramları",
+          "Ana Grup Elementleri",
+          "Geçiş Elementleri ve Koordinasyon Bileşikleri"
+        ]
+      },
+      {
+        "ders": "ÖABT: Organik Kimya",
+        "konular": [
+          "Alkanlar, Alkenler, Alkinler",
+          "Aromatik Bileşikler",
+          "Alkil Halojenürler",
+          "Alkoller, Eterler",
+          "Aldehit ve Ketonlar",
+          "Karboksilik Asitler ve Türevleri",
+          "Aminler",
+          "Stereokimya",
+          "Reaksiyon Mekanizmaları",
+          "Biyomoleküller"
+        ]
+      },
+      {
+        "ders": "ÖABT: Fizikokimya",
+        "konular": [
+          "Termodinamiğin Yasaları",
+          "Termokimya",
+          "Faz Dengeleri",
+          "Çözelti Termodinamiği",
+          "Kimyasal Kinetik",
+          "Elektrokimya",
+          "Kuantum Kimyasına Giriş"
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "ÖABT Biyoloji"
+    ],
+    "dersler": [
+      {
+        "ders": "ÖABT: Hücre ve Metabolizma",
+        "konular": [
+          "Hücre Yapısı",
+          "Hücre Zarı ve Madde Taşınımı",
+          "Enzimler",
+          "Hücresel Solunum",
+          "Fotosentez",
+          "Hücre Bölünmeleri"
+        ]
+      },
+      {
+        "ders": "ÖABT: Bitki Biyolojisi",
+        "konular": [
+          "Bitki Dokuları",
+          "Kök, Gövde ve Yaprak",
+          "Bitkilerde Madde Taşınımı",
+          "Bitkilerde Üreme",
+          "Bitki Hormonları ve Büyüme"
+        ]
+      },
+      {
+        "ders": "ÖABT: İnsan ve Hayvan Biyolojisi",
+        "konular": [
+          "Sindirim Sistemi",
+          "Dolaşım ve Bağışıklık",
+          "Solunum Sistemi",
+          "Boşaltım Sistemi",
+          "Sinir Sistemi",
+          "Endokrin Sistem",
+          "Duyu Organları",
+          "Destek ve Hareket Sistemi",
+          "Üreme ve Embriyonik Gelişim",
+          "Hayvan Doku ve Sistemleri Karşılaştırması"
+        ]
+      },
+      {
+        "ders": "ÖABT: Ekoloji",
+        "konular": [
+          "Ekosistem ve Enerji Akışı",
+          "Madde Döngüleri",
+          "Populasyon Ekolojisi",
+          "Komünite Ekolojisi",
+          "Biyomlar",
+          "Çevre Sorunları"
+        ]
+      },
+      {
+        "ders": "ÖABT: Canlıların Sınıflandırılması",
+        "konular": [
+          "Sınıflandırma İlkeleri",
+          "Bakteriler ve Arkeler",
+          "Protistler",
+          "Mantarlar",
+          "Bitkiler Âlemi",
+          "Hayvanlar Âlemi",
+          "Virüsler"
+        ]
+      },
+      {
+        "ders": "ÖABT: Genetik",
+        "konular": [
+          "Mendel Genetiği",
+          "Kalıtımın Kromozom Teorisi",
+          "Eşeye Bağlı Kalıtım",
+          "DNA ve Replikasyon",
+          "Protein Sentezi",
+          "Gen Düzenlenmesi",
+          "Mutasyonlar",
+          "Biyoteknoloji ve Genetik Mühendisliği",
+          "Populasyon Genetiği ve Evrim"
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "ÖABT Rehberlik"
+    ],
+    "dersler": [
+      {
+        "ders": "ÖABT: Temel Psikolojik Kavramlar",
+        "konular": [
+          "Psikolojinin Temel Kavramları",
+          "Gelişim Psikolojisi",
+          "Öğrenme Kuramları",
+          "Kişilik Kuramları",
+          "Motivasyon ve Duygu",
+          "Bilişsel Süreçler"
+        ]
+      },
+      {
+        "ders": "ÖABT: Rehberlik Kuramları, İlkeleri ve Teknikleri",
+        "konular": [
+          "Rehberliğin Temelleri ve İlkeleri",
+          "Psikanalitik Yaklaşım",
+          "Davranışçı Yaklaşım",
+          "Hümanistik Yaklaşım",
+          "Bilişsel-Davranışçı Yaklaşım",
+          "Çözüm Odaklı ve Diğer Yaklaşımlar",
+          "Okulda Psikolojik Danışma Hizmetleri"
+        ]
+      },
+      {
+        "ders": "ÖABT: Davranış ve Uyum Sorunları",
+        "konular": [
+          "Gelişim Dönemlerinde Sorunlar",
+          "Okul ve Davranış Sorunları",
+          "Kaygı ve Depresyon",
+          "Dikkat ve Öğrenme Güçlüğü",
+          "Kriz ve Travma"
+        ]
+      },
+      {
+        "ders": "ÖABT: Bireyi Tanıma Teknikleri",
+        "konular": [
+          "Test Teknikleri",
+          "Test Dışı Teknikler",
+          "Ölçme Kavramları",
+          "Gözlem ve Görüşme",
+          "Sosyometri",
+          "Vaka İncelemesi"
+        ]
+      },
+      {
+        "ders": "ÖABT: Bireysel ve Grupla Psikolojik Danışma",
+        "konular": [
+          "Danışma Süreci",
+          "Temel Danışma Becerileri",
+          "Bireysel Danışma Uygulamaları",
+          "Grupla Psikolojik Danışma",
+          "Grup Dinamikleri"
+        ]
+      },
+      {
+        "ders": "ÖABT: Mesleki Rehberlik ve Kariyer Danışmanlığı",
+        "konular": [
+          "Meslek Seçimi Kuramları",
+          "Kariyer Gelişimi",
+          "Mesleki İlgi ve Yetenek Değerlendirme",
+          "Kariyer Danışma Uygulamaları"
+        ]
+      },
+      {
+        "ders": "ÖABT: Rehberlikte Araştırma ve Program Geliştirme",
+        "konular": [
+          "Araştırma Yöntemleri",
+          "İstatistik Temelleri",
+          "Rehberlik Programı Geliştirme",
+          "Program Değerlendirme"
+        ]
+      },
+      {
+        "ders": "ÖABT: Meslek Etiği ve Yasal Konular",
+        "konular": [
+          "Meslek Etiği İlkeleri",
+          "Gizlilik ve Sınırları",
+          "Rehberlik ve Psikolojik Danışmayla İlgili Mevzuat"
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "ÖABT Okul Öncesi"
+    ],
+    "dersler": [
+      {
+        "ders": "ÖABT: Alan Bilgisi: Okul Öncesi Eğitime Giriş",
+        "konular": [
+          "Okul Öncesi Eğitimin Tarihçesi ve İlkeleri",
+          "Okul Öncesi Eğitim Kurumları"
+        ]
+      },
+      {
+        "ders": "ÖABT: Alan Bilgisi: Çocuk Sağlığı ve İlk Yardım",
+        "konular": [
+          "Çocuk Sağlığı",
+          "Beslenme",
+          "Hastalıklar ve Korunma",
+          "İlk Yardım"
+        ]
+      },
+      {
+        "ders": "ÖABT: Alan Bilgisi: Erken Çocuklukta Gelişim",
+        "konular": [
+          "Fiziksel Gelişim",
+          "Bilişsel Gelişim",
+          "Dil Gelişimi",
+          "Sosyal-Duygusal Gelişim",
+          "Motor Gelişim",
+          "Oyun Gelişimi"
+        ]
+      },
+      {
+        "ders": "ÖABT: Alan Bilgisi: Çocuk Ruh Sağlığı",
+        "konular": [
+          "Ruh Sağlığının Temelleri",
+          "Gelişimsel Sorunlar",
+          "Davranış Problemleri ve Başa Çıkma",
+          "Koruyucu Ruh Sağlığı"
+        ]
+      },
+      {
+        "ders": "ÖABT: Alan Bilgisi: Erken Çocukluk Edebiyatı",
+        "konular": [
+          "Okul Öncesi Çocuk Edebiyatı",
+          "Masal, Şiir, Resimli Kitap",
+          "Kitap Seçimi ve Kullanımı"
+        ]
+      },
+      {
+        "ders": "ÖABT: Alan Bilgisi: Programlar, Yöntemler ve Yaklaşımlar",
+        "konular": [
+          "Okul Öncesi Eğitim Programı",
+          "Montessori",
+          "Reggio Emilia",
+          "Waldorf",
+          "High/Scope",
+          "Proje Yaklaşımı",
+          "Öğrenme Merkezleri"
+        ]
+      },
+      {
+        "ders": "ÖABT: Alan Bilgisi: Aile Eğitimi ve Çocuk Hakları",
+        "konular": [
+          "Aile Eğitimi Programları",
+          "Aile Katılımı",
+          "Çocuk Hakları Sözleşmesi",
+          "Çocuk İstismarı ve İhmali"
+        ]
+      },
+      {
+        "ders": "ÖABT: Alan Eğitimi",
+        "konular": [
+          {
+            "ad": "Fen ve Matematik Eğitimi",
+            "eski": [
+              "Fen Eğitimi",
+              "Matematik Eğitimi"
+            ]
+          },
+          {
+            "ad": "Sanat, Müzik, Oyun ve Drama",
+            "eski": [
+              "Sanat Eğitimi",
+              "Müzik Eğitimi",
+              "Oyun",
+              "Drama"
+            ]
+          },
+          {
+            "ad": "Okula Hazırlık ve Değerlendirme",
+            "eski": [
+              "Öğrenme Yaklaşımları",
+              "Okula Uyum ve Okul Olgunluğu",
+              "Okuma-Yazmaya Hazırlık",
+              "Eğitimde Ölçme ve Değerlendirme"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "ÖABT Beden Eğitimi"
+    ],
+    "dersler": [
+      {
+        "ders": "ÖABT: Beden Eğitimi ve Spor Temelleri",
+        "konular": [
+          "Beden Eğitimi ve Sporun Tarihsel, Felsefi ve Sosyal Temelleri",
+          "Beden Eğitimi ve Spor Yönetimi",
+          "Engelliler İçin Beden Eğitimi ve Spor",
+          "Eğitsel Oyunlar"
+        ]
+      },
+      {
+        "ders": "ÖABT: Bilimsel Temeller",
+        "konular": [
+          "İnsan Anatomisi ve Kinezyoloji",
+          "Egzersiz Fizyolojisi",
+          "Sağlık Bilgisi ve İlk Yardım",
+          "Egzersiz ve Beslenme",
+          "Psikomotor Gelişim",
+          "Beceri Öğrenme"
+        ]
+      },
+      {
+        "ders": "ÖABT: Antrenman ve Fiziksel Uygunluk",
+        "konular": [
+          "Antrenman Bilgisi",
+          "Fiziksel Uygunluk",
+          "Güç, Dayanıklılık, Sürat ve Esneklik"
+        ]
+      },
+      {
+        "ders": "ÖABT: Spor Dalları",
+        "konular": [
+          "Atletizm",
+          "Takım Sporları (Basketbol, Voleybol, Futbol, Hentbol)",
+          "Ritim Eğitimi, Dans ve Halk Oyunları",
+          "Jimnastik"
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "ÖABT Özel Eğitim"
+    ],
+    "dersler": [
+      {
+        "ders": "ÖABT: Alan Bilgisi",
+        "konular": [
+          "Zihin Yetersizliği ve Otizm Spektrum Bozukluğu",
+          "Öğrenme Güçlüğü ve Özel Yetenek",
+          "İşitme ve Görme Yetersizliği",
+          "Erken Çocuklukta Özel Eğitim",
+          "Uygulamalı Davranış Analizi",
+          "Bireyselleştirilmiş Eğitim Programları",
+          "Özel Eğitimde Değerlendirme",
+          "Dil ve İletişim Becerilerinin Desteklenmesi",
+          "Özel Eğitim Politikaları ve Yasal Düzenlemeler"
+        ]
+      },
+      {
+        "ders": "ÖABT: Alan Eğitimi",
+        "konular": [
+          {
+            "ad": "Program ve Aile Eğitimi",
+            "eski": [
+              "2024 TYMM Özel Eğitim Programları",
+              "Aile Eğitimi"
+            ]
+          },
+          {
+            "ad": "Türkçe ve Okuma-Yazma Öğretimi",
+            "eski": [
+              "Okuma-Yazma Öğretimi",
+              "Türkçe Öğretimi"
+            ]
+          },
+          {
+            "ad": "Matematik, Fen ve Sosyal Bilgiler",
+            "eski": [
+              "Fen ve Sosyal Bilgiler Öğretimi",
+              "Matematik Öğretimi"
+            ]
+          },
+          {
+            "ad": "Sanat, Spor ve Müzik",
+            "eski": [
+              "Sanatsal Becerilerin Öğretimi",
+              "Fiziksel Eğitim ve Spor",
+              "Oyun ve Müzik"
+            ]
+          },
+          {
+            "ad": "Sosyal Uyum",
+            "eski": [
+              "Sosyal Uyum Becerilerinin Öğretimi"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "YKS YDT İngilizce"
+    ],
+    "dersler": [
+      {
+        "ders": "YDT İngilizce",
+        "konular": [
+          {
+            "ad": "Sözcük Bilgisi",
+            "grup": "Kelime Bilgisi"
+          },
+          {
+            "ad": "Deyimler ve Sabit Kalıplar",
+            "grup": "Kelime Bilgisi"
+          },
+          {
+            "ad": "Zamanlar (Tenses)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Modals",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Edilgen Çatı (Passive Voice)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Koşul Cümleleri (Conditionals)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Dolaylı Anlatım (Reported Speech)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Sıfat Cümlecikleri (Relative Clauses)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Ad Cümlecikleri (Noun Clauses)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Gerunds ve Infinitives",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Bağlaçlar ve Bağlantı İfadeleri",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Edatlar (Prepositions)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Belirleyiciler ve Artikeller",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Karşılaştırma (Comparatives)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Dilek Kipi (Wish / Subjunctive)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Ettirgen Yapılar (Causatives)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Cümle Tamamlama",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Çeviri (Yabancı Dilden Türkçeye)",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Çeviri (Türkçeden Yabancı Dile)",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Anlamca Yakın Cümle",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Diyalog Tamamlama",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Okuma Parçası (Paragraf)",
+            "grup": "Paragraf Düzeyi"
+          },
+          {
+            "ad": "Paragraf Tamamlama",
+            "grup": "Paragraf Düzeyi"
+          },
+          {
+            "ad": "Akışı Bozan Cümle",
+            "grup": "Paragraf Düzeyi"
+          },
+          {
+            "ad": "Kloz Test (Boşluk Doldurma)",
+            "grup": "Paragraf Düzeyi"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "YKS YDT Almanca"
+    ],
+    "dersler": [
+      {
+        "ders": "YDT Almanca",
+        "konular": [
+          {
+            "ad": "Sözcük Bilgisi",
+            "grup": "Kelime Bilgisi"
+          },
+          {
+            "ad": "Deyimler ve Sabit Kalıplar",
+            "grup": "Kelime Bilgisi"
+          },
+          {
+            "ad": "Zamanlar (Präsens, Perfekt, Präteritum, Futur)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Artikel ve Hâller (Kasus)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Sıfat Çekimi",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Edatlar (Präpositionen)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Modal Fiiller",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Ayrılabilen Fiiller",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Yan Cümleler (Nebensatz)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Dilek Kipi (Konjunktiv II)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Edilgen Çatı (Passiv)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Bağlaçlar",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Zamirler ve Dönüşlü Fiiller",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Karşılaştırma",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Dolaylı Anlatım",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Cümle Tamamlama",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Çeviri (Yabancı Dilden Türkçeye)",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Çeviri (Türkçeden Yabancı Dile)",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Anlamca Yakın Cümle",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Diyalog Tamamlama",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Okuma Parçası (Paragraf)",
+            "grup": "Paragraf Düzeyi"
+          },
+          {
+            "ad": "Paragraf Tamamlama",
+            "grup": "Paragraf Düzeyi"
+          },
+          {
+            "ad": "Akışı Bozan Cümle",
+            "grup": "Paragraf Düzeyi"
+          },
+          {
+            "ad": "Kloz Test (Boşluk Doldurma)",
+            "grup": "Paragraf Düzeyi"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "YKS YDT Fransızca"
+    ],
+    "dersler": [
+      {
+        "ders": "YDT Fransızca",
+        "konular": [
+          {
+            "ad": "Sözcük Bilgisi",
+            "grup": "Kelime Bilgisi"
+          },
+          {
+            "ad": "Deyimler ve Sabit Kalıplar",
+            "grup": "Kelime Bilgisi"
+          },
+          {
+            "ad": "Zamanlar (Présent, Passé Composé, Imparfait, Futur)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Subjonctif",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Conditionnel",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Zamirler (COD, COI, y, en)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Artikel ve Edatlar",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Sıfat ve Zarflar",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Edilgen Çatı (Passif)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Dolaylı Anlatım",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Bağlaçlar",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Gérondif ve Participe",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Karşılaştırma",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Sıfat Cümlecikleri (Pronoms Relatifs)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Cümle Tamamlama",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Çeviri (Yabancı Dilden Türkçeye)",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Çeviri (Türkçeden Yabancı Dile)",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Anlamca Yakın Cümle",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Diyalog Tamamlama",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Okuma Parçası (Paragraf)",
+            "grup": "Paragraf Düzeyi"
+          },
+          {
+            "ad": "Paragraf Tamamlama",
+            "grup": "Paragraf Düzeyi"
+          },
+          {
+            "ad": "Akışı Bozan Cümle",
+            "grup": "Paragraf Düzeyi"
+          },
+          {
+            "ad": "Kloz Test (Boşluk Doldurma)",
+            "grup": "Paragraf Düzeyi"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "YKS YDT Arapça"
+    ],
+    "dersler": [
+      {
+        "ders": "YDT Arapça",
+        "konular": [
+          {
+            "ad": "Sözcük Bilgisi",
+            "grup": "Kelime Bilgisi"
+          },
+          {
+            "ad": "Deyimler ve Sabit Kalıplar",
+            "grup": "Kelime Bilgisi"
+          },
+          {
+            "ad": "İsim Cümlesi ve Fiil Cümlesi",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Fiil Çekimleri (Mazi, Muzari, Emir)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Fiil Bâbları (Vezinler)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "İ'rab Hâlleri (Merfû, Mansûb, Mecrûr)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "İzafet ve Sıfat Tamlaması",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Zamirler",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Edatlar (Harf-i Cer)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Kâne ve Kardeşleri",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "İnne ve Kardeşleri",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Şart ve Nefy",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Sayılar ve Sayı-Sayılan",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Türemiş İsimler (Fail, Mef'ûl, Masdar)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Cümle Tamamlama",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Çeviri (Yabancı Dilden Türkçeye)",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Çeviri (Türkçeden Yabancı Dile)",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Anlamca Yakın Cümle",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Diyalog Tamamlama",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Okuma Parçası (Paragraf)",
+            "grup": "Paragraf Düzeyi"
+          },
+          {
+            "ad": "Paragraf Tamamlama",
+            "grup": "Paragraf Düzeyi"
+          },
+          {
+            "ad": "Akışı Bozan Cümle",
+            "grup": "Paragraf Düzeyi"
+          },
+          {
+            "ad": "Kloz Test (Boşluk Doldurma)",
+            "grup": "Paragraf Düzeyi"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "YKS YDT Rusça"
+    ],
+    "dersler": [
+      {
+        "ders": "YDT Rusça",
+        "konular": [
+          {
+            "ad": "Sözcük Bilgisi",
+            "grup": "Kelime Bilgisi"
+          },
+          {
+            "ad": "Deyimler ve Sabit Kalıplar",
+            "grup": "Kelime Bilgisi"
+          },
+          {
+            "ad": "Hâller (Падежи)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Fiil Çekimi ve Aspektler (Görünüş)",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Hareket Fiilleri",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Fiil Önekleri",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Sıfat ve Zamir Çekimi",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Sayılar ve Sayı-Sayılan Uyumu",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Edatlar",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Bağlaçlar ve Yan Cümleler",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Karşılaştırma ve Üstünlük",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Sıfat-Fiil ve Zarf-Fiil",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Dilek-Koşul Cümleleri",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Olumsuzluk ve Soru Yapıları",
+            "grup": "Dil Bilgisi"
+          },
+          {
+            "ad": "Cümle Tamamlama",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Çeviri (Yabancı Dilden Türkçeye)",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Çeviri (Türkçeden Yabancı Dile)",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Anlamca Yakın Cümle",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Diyalog Tamamlama",
+            "grup": "Cümle Düzeyi"
+          },
+          {
+            "ad": "Okuma Parçası (Paragraf)",
+            "grup": "Paragraf Düzeyi"
+          },
+          {
+            "ad": "Paragraf Tamamlama",
+            "grup": "Paragraf Düzeyi"
+          },
+          {
+            "ad": "Akışı Bozan Cümle",
+            "grup": "Paragraf Düzeyi"
+          },
+          {
+            "ad": "Kloz Test (Boşluk Doldurma)",
+            "grup": "Paragraf Düzeyi"
+          }
+        ]
+      }
+    ]
+  }
+]
