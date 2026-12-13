@@ -4,6 +4,7 @@ import 'dart:io';
 import 'dart:math' as math;
 import 'dart:ui' as ui;
 
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart' show Ticker;
@@ -137,7 +138,7 @@ Future<List<XFile>> _sayfaResimleri(
     }
   }
   final sayfaSayisi = math.max(adet, (enAlt / _sayfaOrani).floor() + 1);
-  final dizin = await getTemporaryDirectory();
+  final dizin = kIsWeb ? null : await getTemporaryDirectory();
   var guvenli = ad.replaceAll(RegExp(r'[^A-Za-z0-9_\-]+'), '_');
   if (guvenli.isEmpty) guvenli = 'not';
   final dosyalar = <XFile>[];
@@ -163,8 +164,17 @@ Future<List<XFile>> _sayfaResimleri(
     final veri = await resim.toByteData(format: ui.ImageByteFormat.png);
     resim.dispose();
     if (veri == null) continue;
+    final bayt = veri.buffer.asUint8List();
+    if (dizin == null) {
+      dosyalar.add(XFile.fromData(
+        bayt,
+        mimeType: 'image/png',
+        name: 'merika_${guvenli}_${i + 1}.png',
+      ));
+      continue;
+    }
     final dosya = File('${dizin.path}/merika_${guvenli}_${i + 1}.png');
-    await dosya.writeAsBytes(veri.buffer.asUint8List());
+    await dosya.writeAsBytes(bayt);
     dosyalar.add(XFile(dosya.path, mimeType: 'image/png'));
   }
   return dosyalar;

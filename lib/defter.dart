@@ -1,12 +1,8 @@
-import 'dart:io';
-
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
-import 'package:path/path.dart' as p;
-import 'package:path_provider/path_provider.dart';
-
 import 'bolum.dart';
 import 'database.dart';
+import 'foto.dart';
 
 enum _Filtre { cozulmedi, cozuldu, hepsi }
 
@@ -111,9 +107,7 @@ class _DefterSayfasiState extends State<DefterSayfasi> {
     );
     if (onay != true) return;
     await AppDatabase.instance.notSil(not['id'] as int);
-    try {
-      await File(not['foto_yolu'] as String).delete();
-    } catch (_) {}
+    await fotoSil(not['foto_yolu'] as String);
     if (!mounted) return;
     _yukle();
   }
@@ -125,7 +119,7 @@ class _DefterSayfasiState extends State<DefterSayfasi> {
         builder: (_) => Scaffold(
           appBar: AppBar(),
           body: Center(
-            child: InteractiveViewer(child: Image.file(File(yol))),
+            child: InteractiveViewer(child: fotoGoster(yol)),
           ),
         ),
       ),
@@ -164,8 +158,8 @@ class _DefterSayfasiState extends State<DefterSayfasi> {
         children: [
           GestureDetector(
             onTap: () => _buyut(yol),
-            child: Image.file(
-              File(yol),
+            child: fotoGoster(
+              yol,
               height: 200,
               width: double.infinity,
               fit: BoxFit.cover,
@@ -371,14 +365,7 @@ class _NotEkleSheetState extends State<_NotEkleSheet> {
     if (foto == null || konuId == null) return;
     setState(() => _kaydediliyor = true);
 
-    final belgeler = await getApplicationDocumentsDirectory();
-    final klasor = Directory(p.join(belgeler.path, 'defter'));
-    await klasor.create(recursive: true);
-    final hedef = p.join(
-      klasor.path,
-      '${DateTime.now().millisecondsSinceEpoch}.jpg',
-    );
-    await File(foto.path).copy(hedef);
+    final hedef = await fotoKaydet(foto, 'defter');
 
     await AppDatabase.instance.notEkle(
       konuId: konuId,
@@ -439,8 +426,8 @@ class _NotEkleSheetState extends State<_NotEkleSheet> {
                 padding: const EdgeInsets.only(bottom: 12),
                 child: ClipRRect(
                   borderRadius: BorderRadius.circular(12),
-                  child: Image.file(
-                    File(_foto!.path),
+                  child: xFotoGoster(
+                    _foto!,
                     height: 180,
                     width: double.infinity,
                     fit: BoxFit.cover,

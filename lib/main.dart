@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -11,6 +12,8 @@ import 'sinav_secim.dart';
 import 'sticker.dart';
 import 'zamanlayici.dart';
 import 'bildirim.dart';
+import 'package:sqflite/sqflite.dart' show databaseFactory;
+import 'package:sqflite_common_ffi_web/sqflite_ffi_web.dart';
 
 const _temaRenkleri = <(String, Color)>[
   ('Yeşil', Color(0xFF1B8A68)),
@@ -23,12 +26,13 @@ const _temaRenkleri = <(String, Color)>[
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  if (kIsWeb) databaseFactory = databaseFactoryFfiWebNoWebWorker;
   await AppDatabase.instance.database;
   await AppDatabase.instance.mufredatiYukle();
   final prefs = await SharedPreferences.getInstance();
   await StickerDeposu.instance.yukle();
   await ZamanDeposu.instance.yukle();
-  await Bildirim.baslat();
+  if (!kIsWeb) await Bildirim.baslat();
   const gecerli = [
     'KPSS Lisans',
     'KPSS Önlisans',

@@ -1,0 +1,530 @@
+[
+  {
+    "sinavlar": [
+      "YKS TYT"
+    ],
+    "dersler": [
+      {
+        "ders": "TYT Türkçe",
+        "konular": [
+          "Sözcükte Anlam",
+          "Cümlede Anlam",
+          "Paragraf",
+          "Paragrafta Anlatım Biçimleri ve Düşünceyi Geliştirme Yolları",
+          "Ses Bilgisi",
+          "Yazım Kuralları",
+          "Noktalama İşaretleri",
+          "Sözcükte Yapı",
+          "Sözcük Türleri",
+          "Fiiller (Çekim, Ek Fiil, Fiilimsiler, Çatı)",
+          "Cümlenin Ögeleri",
+          "Cümle Türleri",
+          "Anlatım Bozuklukları"
+        ]
+      },
+      {
+        "ders": "TYT Matematik",
+        "konular": [
+          "Temel Kavramlar",
+          "Sayı Basamakları",
+          "Bölme ve Bölünebilme",
+          "EBOB - EKOK",
+          "Rasyonel Sayılar",
+          "Basit Eşitsizlikler",
+          "Mutlak Değer",
+          "Üslü Sayılar",
+          "Köklü Sayılar",
+          "Çarpanlara Ayırma",
+          "Oran - Orantı",
+          "Denklem Çözme",
+          "İkinci Dereceden Denklemler",
+          {
+            "ad": "Sayı ve Kesir Problemleri",
+            "eski": [
+              "Problemler"
+            ]
+          },
+          "Yaş Problemleri",
+          "İşçi - Havuz Problemleri",
+          "Hareket Problemleri",
+          "Yüzde, Kâr - Zarar ve Faiz Problemleri",
+          "Karışım Problemleri",
+          "Kümeler",
+          "Mantık",
+          "Fonksiyonlar",
+          "Polinomlar",
+          {
+            "ad": "Permütasyon ve Kombinasyon",
+            "eski": [
+              "Permütasyon - Kombinasyon - Olasılık"
+            ]
+          },
+          "Olasılık",
+          "Veri, Tablo ve Grafikler",
+          "Doğruda ve Üçgende Açılar",
+          "Üçgenler",
+          "Üçgenlerde Eşlik ve Benzerlik",
+          "Üçgenlerde Açıortay, Kenarortay ve Alan",
+          "Çokgenler ve Dörtgenler",
+          "Çember ve Daire",
+          "Analitik Geometri",
+          "Katı Cisimler"
+        ]
+      },
+      {
+        "ders": "TYT Tarih",
+        "konular": [
+          "Tarih ve Zaman",
+          "İlk ve Orta Çağlarda Türk Dünyası",
+          "İslam Medeniyetinin Doğuşu",
+          {
+            "ad": "Türklerin İslamiyet'i Kabulü ve İlk Türk İslam Devletleri",
+            "eski": [
+              "İlk Türk-İslam Devletleri ve Türkiye Selçuklu Devleti"
+            ]
+          },
+          "Yerleşme ve Devletleşme Sürecinde Selçuklu Türkiyesi",
+          {
+            "ad": "Beylikten Devlete Osmanlı Siyaseti (1302-1453)",
+            "eski": [
+              "Osmanlı Kuruluş ve Yükselme"
+            ]
+          },
+          "Devletleşme Sürecinde Savaşçılar ve Askerler",
+          "Beylikten Devlete Osmanlı Medeniyeti",
+          "Dünya Gücü Osmanlı (1453-1595)",
+          "Sultan ve Osmanlı Merkez Teşkilatı",
+          "Klasik Çağda Osmanlı Toplum Düzeni",
+          {
+            "ad": "Değişen Dünya Dengeleri Karşısında Osmanlı Siyaseti (1595-1774)",
+            "eski": [
+              "Osmanlı Duraklama, Gerileme ve Dağılma"
+            ]
+          },
+          "Değişim Çağında Avrupa ve Osmanlı",
+          "Devrimler Çağında Değişen Devlet-Toplum İlişkileri",
+          "Uluslararası İlişkilerde Denge Stratejisi (1774-1914)",
+          "XIX ve XX. Yüzyılda Değişen Sosyo-Ekonomik Hayat",
+          "XX. Yüzyıl Başlarında Osmanlı Devleti ve Dünya",
+          {
+            "ad": "Millî Mücadele",
+            "eski": [
+              "Kurtuluş Savaşı"
+            ]
+          },
+          {
+            "ad": "Atatürkçülük ve Türk İnkılabı",
+            "eski": [
+              "Atatürk İlke ve İnkılapları"
+            ]
+          },
+          "Cumhuriyet Dönemi ve Dış Politika",
+          "Çağdaş Türk ve Dünya Tarihi"
+        ]
+      },
+      {
+        "ders": "TYT Coğrafya",
+        "konular": [
+          "Doğa ve İnsan",
+          "Dünya'nın Şekli ve Hareketleri",
+          "Harita Bilgisi",
+          "Atmosfer ve İklim",
+          "Yerin Şekillenmesi",
+          "Yer Şekilleri: Tektonik, İç ve Dış Kuvvetler",
+          "Su, Toprak ve Bitki",
+          "Nüfus ve Yerleşme",
+          "Göçler",
+          "Ekonomik Faaliyetler",
+          "Bölgeler ve Ülkeler",
+          "Uluslararası Ulaşım Hatları",
+          "Çevre ve Doğal Afetler"
+        ]
+      },
+      {
+        "ders": "TYT Felsefe",
+        "konular": [
+          "Felsefeyle Tanışma",
+          "Felsefe ile Düşünme",
+          "Bilgi Felsefesi",
+          "Varlık Felsefesi",
+          "Ahlak Felsefesi",
+          "Sanat Felsefesi",
+          "Din Felsefesi",
+          "Siyaset Felsefesi",
+          "Bilim Felsefesi"
+        ]
+      },
+      {
+        "ders": "TYT Din Kültürü",
+        "konular": [
+          "Bilgi ve İnanç",
+          "Din ve İslam",
+          "İslam ve İbadet",
+          {
+            "ad": "Gençlik ve Değerler",
+            "eski": [
+              "Ahlak ve Değerler"
+            ]
+          },
+          "Gönül Coğrafyamız",
+          "Allah-İnsan İlişkisi",
+          {
+            "ad": "Hz. Muhammed ve Gençlik",
+            "eski": [
+              "Hz. Muhammed'in Hayatı"
+            ]
+          },
+          "Din ve Hayat",
+          "Ahlaki Tutum ve Davranışlar",
+          {
+            "ad": "İslam Düşüncesinde İtikadi, Siyasi ve Fıkhi Yorumlar",
+            "eski": [
+              "İslam Düşüncesinde Yorumlar"
+            ]
+          }
+        ]
+      },
+      {
+        "ders": "TYT Fizik",
+        "konular": [
+          "Fizik Bilimine Giriş",
+          "Madde ve Özellikleri",
+          "Hareket ve Kuvvet",
+          "İş, Güç ve Enerji",
+          "Isı ve Sıcaklık",
+          "Elektrostatik",
+          {
+            "ad": "Elektrik ve Manyetizma",
+            "eski": [
+              "Elektrik Akımı ve Manyetizma"
+            ]
+          },
+          "Basınç ve Kaldırma Kuvveti",
+          "Dalgalar",
+          "Optik"
+        ]
+      },
+      {
+        "ders": "TYT Kimya",
+        "konular": [
+          "Kimya Bilimi",
+          "Atom ve Periyodik Sistem",
+          "Kimyasal Türler Arası Etkileşimler",
+          "Maddenin Halleri",
+          "Doğa ve Kimya",
+          {
+            "ad": "Kimyanın Temel Kanunları ve Kimyasal Hesaplamalar",
+            "eski": [
+              "Kimyanın Temel Kanunları"
+            ]
+          },
+          "Karışımlar",
+          "Asitler, Bazlar ve Tuzlar",
+          "Kimya Her Yerde"
+        ]
+      },
+      {
+        "ders": "TYT Biyoloji",
+        "konular": [
+          "Yaşam Bilimi Biyoloji",
+          "Canlıların Ortak Özellikleri",
+          "Canlıların Temel Bileşenleri",
+          "Hücre ve Organeller",
+          "Madde Geçişleri",
+          "Canlıların Sınıflandırılması",
+          "Canlılar Dünyası (Bakteri, Protista, Mantar, Bitki, Hayvan)",
+          "Hücre Bölünmeleri",
+          {
+            "ad": "Kalıtımın Genel İlkeleri",
+            "eski": [
+              "Kalıtım"
+            ]
+          },
+          {
+            "ad": "Ekosistem Ekolojisi ve Güncel Çevre Sorunları",
+            "eski": [
+              "Ekosistem Ekolojisi"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "YKS AYT SAY",
+      "YKS AYT EA"
+    ],
+    "dersler": [
+      {
+        "ders": "AYT Matematik",
+        "konular": [
+          "Fonksiyonlar",
+          "Polinomlar",
+          "İkinci Dereceden Denklemler",
+          "Eşitsizlikler",
+          "Parabol",
+          "Denklem ve Eşitsizlik Sistemleri",
+          "Trigonometri",
+          "Toplam-Fark ve İki Kat Açı Formülleri",
+          "Trigonometrik Denklemler",
+          {
+            "ad": "Üstel ve Logaritmik Fonksiyonlar",
+            "eski": [
+              "Logaritma"
+            ]
+          },
+          "Diziler",
+          "Limit ve Süreklilik",
+          "Türev",
+          "İntegral",
+          "Permütasyon - Kombinasyon - Binom - Olasılık",
+          "Üçgenler ve Çokgenler",
+          "Çember ve Daire",
+          "Analitik Geometri",
+          "Çemberin Analitik İncelenmesi",
+          "Dönüşümler",
+          "Katı Cisimler"
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "YKS AYT SAY"
+    ],
+    "dersler": [
+      {
+        "ders": "AYT Fizik",
+        "konular": [
+          "Vektörler",
+          "Kuvvet, Denge ve Tork",
+          "Bağıl Hareket ve Atışlar",
+          "Newton'un Hareket Yasaları",
+          "İş, Enerji ve Güç",
+          "İtme ve Momentum",
+          "Elektrik Alan ve Potansiyel",
+          "Manyetizma ve Elektromanyetik İndüksiyon",
+          {
+            "ad": "Alternatif Akım ve Transformatörler",
+            "eski": [
+              "Alternatif Akım"
+            ]
+          },
+          "Çembersel Hareket",
+          "Basit Harmonik Hareket",
+          "Kütle Çekim",
+          "Dalga Mekaniği",
+          {
+            "ad": "Atom Fiziğine Giriş ve Radyoaktivite",
+            "eski": [
+              "Atom Fiziği ve Modern Fizik"
+            ]
+          },
+          "Modern Fizik",
+          "Modern Fiziğin Teknolojideki Uygulamaları"
+        ]
+      },
+      {
+        "ders": "AYT Kimya",
+        "konular": [
+          "Modern Atom Teorisi",
+          "Gazlar",
+          "Sıvı Çözeltiler",
+          "Kimyasal Tepkimelerde Enerji",
+          "Kimyasal Tepkimelerde Hız",
+          "Kimyasal Denge",
+          "Asit-Baz Dengesi",
+          "Çözünürlük Dengesi",
+          "Kimya ve Elektrik",
+          "Karbon Kimyasına Giriş",
+          "Organik Bileşikler",
+          "Enerji Kaynakları ve Bilimsel Gelişmeler"
+        ]
+      },
+      {
+        "ders": "AYT Biyoloji",
+        "konular": [
+          "Sinir Sistemi",
+          "Endokrin Sistem",
+          "Duyu Organları",
+          "Destek ve Hareket Sistemi",
+          "Sindirim Sistemi",
+          "Dolaşım ve Bağışıklık Sistemi",
+          "Solunum Sistemi",
+          "Boşaltım Sistemi",
+          "Üreme Sistemi ve Embriyonik Gelişim",
+          {
+            "ad": "Nükleik Asitler ve DNA'nın Kendini Eşlemesi",
+            "eski": [
+              "Genden Proteine"
+            ]
+          },
+          "Genetik Şifre ve Protein Sentezi",
+          "Genetik Mühendisliği ve Biyoteknoloji",
+          "Canlılarda Enerji Dönüşümleri",
+          "Bitki Biyolojisi",
+          "Komünite ve Popülasyon Ekolojisi",
+          "Canlılar ve Çevre"
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "YKS AYT EA",
+      "YKS AYT SÖZ"
+    ],
+    "dersler": [
+      {
+        "ders": "AYT Edebiyat",
+        "konular": [
+          "Anlam Bilgisi",
+          "Güzel Sanatlar ve Edebiyat",
+          "Şiir Bilgisi",
+          "Edebi Sanatlar",
+          "Metinlerin Sınıflandırılması",
+          "İslamiyet Öncesi Türk Edebiyatı",
+          "Halk Edebiyatı",
+          "Divan Edebiyatı",
+          "Tanzimat Edebiyatı",
+          "Servet-i Fünun",
+          "Fecr-i Ati",
+          "Millî Edebiyat",
+          "Cumhuriyet Dönemi Şiir",
+          "Cumhuriyet Dönemi Roman ve Hikâye",
+          "Tiyatro",
+          "Edebiyat Akımları",
+          "Dünya Edebiyatı",
+          "Hikâye (Tür Bilgisi)",
+          "Masal ve Fabl",
+          "Destan ve Efsane",
+          "Roman (Tür Bilgisi)",
+          "Biyografi ve Otobiyografi",
+          "Mektup ve E-posta",
+          "Günlük ve Blog",
+          "Anı (Hatıra)",
+          "Haber Metni",
+          "Gezi Yazısı",
+          "Makale",
+          "Sohbet ve Fıkra",
+          "Eleştiri",
+          "Mülakat ve Röportaj",
+          "Deneme",
+          "Söylev (Nutuk)"
+        ]
+      },
+      {
+        "ders": "AYT Tarih-1",
+        "konular": [
+          "Tarih Bilimi",
+          "Uygarlığın Doğuşu",
+          "İlk Türk Devletleri",
+          "İslam Tarihi ve Uygarlığı",
+          "Türk-İslam Devletleri",
+          "Türkiye Selçuklu Devleti",
+          "Osmanlı Kuruluş ve Yükselme",
+          "Osmanlı Duraklama ve Gerileme",
+          "Osmanlı Dağılma Dönemi",
+          "Kurtuluş Savaşı",
+          "Atatürk İlke ve İnkılapları",
+          "Atatürk Dönemi İç ve Dış Politika",
+          "Osmanlı Kültür ve Medeniyeti",
+          "XX. Yüzyıl Başlarında Osmanlı Devleti ve Dünya",
+          "İki Savaş Arasındaki Dönemde Türkiye ve Dünya",
+          "II. Dünya Savaşı Sürecinde Türkiye ve Dünya",
+          "II. Dünya Savaşı Sonrasında Türkiye ve Dünya",
+          "Toplumsal Devrim Çağında Dünya ve Türkiye",
+          "21. Yüzyılın Eşiğinde Türkiye ve Dünya"
+        ]
+      },
+      {
+        "ders": "AYT Coğrafya-1",
+        "konular": [
+          "Doğa ve İnsan",
+          "Dünya'nın Şekli ve Hareketleri",
+          "Harita Bilgisi",
+          "Atmosfer ve İklim",
+          "İç ve Dış Kuvvetler",
+          "Su, Toprak ve Bitki Örtüsü",
+          "Nüfus, Göç ve Yerleşme",
+          "Ekonomik Faaliyetler",
+          "Doğal Afetler"
+        ]
+      }
+    ]
+  },
+  {
+    "sinavlar": [
+      "YKS AYT SÖZ"
+    ],
+    "dersler": [
+      {
+        "ders": "AYT Tarih-2",
+        "konular": [
+          "Orta Çağ'da Avrupa",
+          "Yeni Çağ Avrupa",
+          "Osmanlı Kültür ve Uygarlığı",
+          "XVII. ve XVIII. Yüzyıl Osmanlı",
+          "XIX. Yüzyıl Osmanlı",
+          "XX. Yüzyıl Başlarında Osmanlı",
+          "Millî Mücadele Dönemi",
+          "Atatürkçülük ve Türk İnkılabı",
+          "İkinci Dünya Savaşı ve Sonrası",
+          "Soğuk Savaş Dönemi",
+          "Küreselleşen Dünya"
+        ]
+      },
+      {
+        "ders": "AYT Coğrafya-2",
+        "konular": [
+          "Ekosistem",
+          "Biyoçeşitlilik",
+          "Nüfus Politikaları",
+          "Şehirleşme",
+          "Ekonomik Faaliyetler ve Ulaşım",
+          "Turizm",
+          "Çevre Sorunları ve Doğal Kaynaklar",
+          "Küresel Ticaret",
+          "Jeopolitik ve Uluslararası Örgütler",
+          "Kültür Bölgeleri"
+        ]
+      },
+      {
+        "ders": "AYT Felsefe Grubu",
+        "konular": [
+          "Felsefe: MÖ 6. Yüzyıl - MS 2. Yüzyıl",
+          "Felsefe: MS 2. - 15. Yüzyıl",
+          "Felsefe: 15. - 17. Yüzyıl",
+          "Felsefe: 18. - 19. Yüzyıl",
+          "Felsefe: 20. Yüzyıl",
+          "Psikoloji Bilimini Tanıyalım",
+          "Psikolojinin Temel Süreçleri",
+          "Öğrenme, Bellek ve Düşünme",
+          "Ruh Sağlığının Temelleri",
+          "Sosyolojiye Giriş",
+          "Birey ve Toplum",
+          "Toplumsal Yapı ve Değişme",
+          "Toplumsal Kurumlar",
+          "Klasik Mantık",
+          "Sembolik Mantık"
+        ]
+      },
+      {
+        "ders": "AYT Din Kültürü",
+        "konular": [
+          "Dünya ve Ahiret",
+          "Kur'an'a Göre Hz. Muhammed",
+          "Kur'an'da Bazı Kavramlar",
+          "İnançla İlgili Meseleler",
+          "Yahudilik ve Hristiyanlık",
+          "İslam ve Bilim",
+          "Anadolu'da İslam",
+          "İslam Düşüncesinde Tasavvufi Yorumlar",
+          "Güncel Dini Meseleler",
+          "Hint ve Çin Dinleri"
+        ]
+      }
+    ]
+  }
+]

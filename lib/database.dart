@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:path/path.dart';
 import 'package:sqflite/sqflite.dart';
@@ -36,7 +37,7 @@ class AppDatabase {
   }
 
   Future<Database> _open() async {
-    final path = join(await getDatabasesPath(), 'merika.db');
+    final path = kIsWeb ? 'merika.db' : join(await getDatabasesPath(), 'merika.db');
     return openDatabase(
       path,
       version: 7,

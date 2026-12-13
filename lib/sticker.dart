@@ -1,10 +1,9 @@
 import 'dart:convert';
-import 'dart:io';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
-import 'package:path_provider/path_provider.dart';
+import 'foto.dart';
 import 'package:phosphoricons_flutter/phosphoricons_flutter.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -280,14 +279,7 @@ class StickerDeposu extends ChangeNotifier {
     );
     if (dosya == null) return false;
 
-    final belgeler = await getApplicationDocumentsDirectory();
-    final klasor = Directory('${belgeler.path}/stickers');
-    if (!await klasor.exists()) {
-      await klasor.create(recursive: true);
-    }
-    final hedef =
-        '${klasor.path}/${DateTime.now().millisecondsSinceEpoch}.jpg';
-    await File(dosya.path).copy(hedef);
+    final hedef = await fotoKaydet(dosya, 'stickers');
 
     liste.add(_yeni('foto', hedef));
     notifyListeners();
@@ -309,22 +301,14 @@ class StickerDeposu extends ChangeNotifier {
     final i = liste.indexWhere((s) => s.id == id);
     if (i < 0) return;
     final s = liste.removeAt(i);
-    if (s.tur == 'foto') {
-      try {
-        await File(s.icerik).delete();
-      } catch (_) {}
-    }
+    if (s.tur == 'foto') await fotoSil(s.icerik);
     notifyListeners();
     await _kaydet();
   }
 
   Future<void> hepsiniSil() async {
     for (final s in List<Sticker>.from(liste)) {
-      if (s.tur == 'foto') {
-        try {
-          await File(s.icerik).delete();
-        } catch (_) {}
-      }
+      if (s.tur == 'foto') await fotoSil(s.icerik);
     }
     liste.clear();
     duzenle = false;
@@ -501,8 +485,8 @@ class _StickerOgesiState extends State<_StickerOgesi> {
         boxShadow: const [BoxShadow(color: Colors.black26, blurRadius: 4)],
       ),
       child: ClipOval(
-        child: Image.file(
-          File(st.icerik),
+        child: fotoGoster(
+          st.icerik,
           fit: BoxFit.cover,
           width: s,
           height: s,
